@@ -1,0 +1,4842 @@
+{
+  "runtime": {
+    "identity": {
+      "model": "Qwen/Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "smoke": false,
+      "seed": 1729,
+      "lr": 0.0001,
+      "rank": 8,
+      "attention": "sdpa",
+      "torch": "2.6.0+cu124",
+      "transformers": "4.49.0",
+      "peft": "0.14.0",
+      "initial_adapter_sha256": "6398ee5b857a8b31da762b0e0e6ace1eb0b09a691e3d68b73af4122dd146414d",
+      "backbone_dtype": "torch.bfloat16",
+      "threads": 2
+    },
+    "gpu": "NVIDIA A10G",
+    "cuda": "12.4",
+    "decode_backend": "dynamic",
+    "decoder_preparations": [],
+    "adapter_parameters": 1089536
+  },
+  "protocol": "forced recorded responses; checkpoint and return per offline update; online adapter stays resident; one HTTP RPC per offline record. Trainer phases nested in trainer_rpc; shared testbed has two provisioned hosts.",
+  "blocks": [
+    {
+      "shape": "16",
+      "mode": "audit",
+      "repeat": -1,
+      "arms": {
+        "online": [
+          {
+            "seconds": 3.5268887859999722,
+            "cpu": 3.5277268700000004,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.6282866359999844,
+                "process_cpu_seconds": 1.6287400420000004
+              },
+              "backward_step": {
+                "wall_seconds": 1.8983635960000242,
+                "process_cpu_seconds": 1.8987571580000004
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 8449541632,
+            "server_peak_bytes": 8465658880,
+            "audit": {
+              "input": "c8fa7a77a33af48cf5c7803c346295cbddf6a11e73315d38d1eb3c05747faea1",
+              "response": "a3fad978b04f4a735483945479b93b106b180a07be4b410acc5e517ce105bdba",
+              "logits": "95a2581fcf9b97d7ff55f6144850f81969a5303341168bfdba07f3c99265a3c4",
+              "gradients": "32d674a79d2ace87eda1256b43bbff882bc5e65cf07d0a67843006707d69170d",
+              "state": "17294ee3a2e4b6969937c4e79d883e8e951b47039bea260757556aeb248b62a6",
+              "installed": "b3e8cf40021844b426a72a7a7ebeef8a59e3b884907306611bb8eca84ea27a9e"
+            }
+          },
+          {
+            "seconds": 3.257308593999994,
+            "cpu": 3.2580680629999996,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3993783909999706,
+                "process_cpu_seconds": 1.3997775889999993
+              },
+              "backward_step": {
+                "wall_seconds": 1.857689229000016,
+                "process_cpu_seconds": 1.858058164000001
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7221370880,
+            "server_peak_bytes": 7221370880,
+            "audit": {
+              "input": "95832a9fd9ca77111e85a7733b874cbbcff48fcb43d26d1371d9ca0081906384",
+              "response": "89f29feeb54dca6630d30bf926eb892a9d7f8eb220027da8f418b179bd9637cf",
+              "logits": "f85f36a0705c218e340702fac3104227e6334553bfe8845ae05d61e98f2daee4",
+              "gradients": "7aecdad93ea3bc643d2cd54aef1c1405d2b91509276788aa522e7ff80bdeac58",
+              "state": "838025b605aa1611fda64ce99294f843a86c6ca4092ce623ab932756ec2e38bb",
+              "installed": "f3d82dc214fe9087aef227b4e5d86ac75ff211db1205288bef3d5c368284f789"
+            }
+          },
+          {
+            "seconds": 3.2676923500000044,
+            "cpu": 3.268342816999999,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3983882059999928,
+                "process_cpu_seconds": 1.3987219589999995
+              },
+              "backward_step": {
+                "wall_seconds": 1.8690681300000165,
+                "process_cpu_seconds": 1.8693947679999994
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7273070080,
+            "server_peak_bytes": 7273070080,
+            "audit": {
+              "input": "1b1e0b9b9a437c58dfba3e1b2ea7b2ca251b4e631d9dea40e85e2d98f6484359",
+              "response": "e07279fe6cf50220d0cb870285e60ee224365285446efe78ca1d34f46337090e",
+              "logits": "0e295d4a7e1c81c3781b833dca05463dd9e259f3d4e6c792a313473e9757aeb6",
+              "gradients": "f7f20b71ac6298935fa6b64750e2aa7aecdac892350d6eacf4507f77d3e21ca6",
+              "state": "220e4f571d423acd1b503aba1f3bfbc4de0144015a5b2a7e592ee31e2e4dd77d",
+              "installed": "1c794eff7c49ce9e37bd9e5d03a7bac248bb8d17cc07cd8175527ada12f90ebc"
+            }
+          },
+          {
+            "seconds": 3.3536430830000086,
+            "cpu": 3.354524757,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.4916816360000098,
+                "process_cpu_seconds": 1.4920244930000024
+              },
+              "backward_step": {
+                "wall_seconds": 1.861728314000004,
+                "process_cpu_seconds": 1.8622757440000015
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7082096640,
+            "server_peak_bytes": 7082096640,
+            "audit": {
+              "input": "c7be7a9c712cf7890d3b1c6e85b9bc7db13c5b89366b73ea3f84093522cd3fcd",
+              "response": "1b685282f62e76da4c7e98ac59ac8e44f52712bac71bd7866ee1da20f2cde456",
+              "logits": "586d5bb54a9b2959a46cb63dadab017b11d7a1a8d07d3e71a8c9bfc463993999",
+              "gradients": "4765313422d86b1a14ff7ac51876b97fa9f6614fd74b4a857e187ab992b64af3",
+              "state": "1f44298839981ec68a65a0460024f37391b78ce78eaf8eb15706aaab901b7406",
+              "installed": "5091600fe23c77001c0f50663029bbce88990d5b594a992048d07fba62da857e"
+            }
+          },
+          {
+            "seconds": 3.2538220730000376,
+            "cpu": 3.2546098510000014,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3908400299999926,
+                "process_cpu_seconds": 1.3911365660000001
+              },
+              "backward_step": {
+                "wall_seconds": 1.8627766799999677,
+                "process_cpu_seconds": 1.863276814999999
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6674216448,
+            "server_peak_bytes": 6674216448,
+            "audit": {
+              "input": "7845a70c1210ecabc4183413401d3acdad089c50ca657942de8e6ad4c7748bcf",
+              "response": "f88d07ccc4b02c4b000fc580eb9768cedb1e085e788a558e0a0574272a63da21",
+              "logits": "2d3607d42b92c77a1562d34e4e3b2127b73439af1daffc89fd9034171d629281",
+              "gradients": "f03d393589cac2ba978f5206c4432c90cb5c4d34bae3964b61de329081981674",
+              "state": "52bffd8de901f4f555f3412cf809942cf0379d68713a06d945767c42b0c2ca37",
+              "installed": "8ff3c9a766ea8de1fd5e60cb4a275a929298ff6d8268ba68b52cba06696d839b"
+            }
+          },
+          {
+            "seconds": 3.254660405999971,
+            "cpu": 3.2553963510000017,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3924201639999865,
+                "process_cpu_seconds": 1.3926454570000004
+              },
+              "backward_step": {
+                "wall_seconds": 1.8620219680000218,
+                "process_cpu_seconds": 1.8625418239999973
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6774240768,
+            "server_peak_bytes": 6774240768,
+            "audit": {
+              "input": "a6660c6072fa5590ac68e3d70c2ebc8d4e0e762670652d9c5a6668b88d31d8b8",
+              "response": "5ba9540fa6bc1b609988b7064f5846cbfc6bc783e6b2c92eedd98877542f41a0",
+              "logits": "fec30a1fc49a9d866f16681f8afcc473efe3f017f3c641fd71ce5daf82b010e3",
+              "gradients": "7ef9a4994318b68e04866670feb1812568228662bfe312f59a5abf943491dfcb",
+              "state": "925752d139a8b4b1deef55dbf2b57d94ed97ec3ff76c98c201352ad9c9e16f4a",
+              "installed": "c5c08b0f3afee45bac8d0d10aecb37ff035e5290cc5d11fce0c263cead8fa4d2"
+            }
+          }
+        ],
+        "offline": [
+          {
+            "seconds": 5.15128802800001,
+            "cpu": 1.352633463,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3126861790000248,
+                "process_cpu_seconds": 1.3128468089999998
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.820480257999975,
+                "process_cpu_seconds": 0.015214225000001136
+              },
+              "install": {
+                "wall_seconds": 0.00974476499999355,
+                "process_cpu_seconds": 0.00974579400000053
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4000,
+              "log_write_bytes": 4000,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0023646469999789588,
+                  "process_cpu_seconds": 0.0005564709999994477
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0724570159999871,
+                  "process_cpu_seconds": 0.0725011449999986
+                },
+                "replay": {
+                  "wall_seconds": 1.587577963000001,
+                  "process_cpu_seconds": 1.5879052679999983
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9631698769999844,
+                  "process_cpu_seconds": 1.9635416610000007
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07712210099998629,
+                  "process_cpu_seconds": 0.05965997000000023
+                }
+              },
+              "cpu": 3.684225005,
+              "peak_bytes": 8465656320,
+              "audit": {
+                "input": "c8fa7a77a33af48cf5c7803c346295cbddf6a11e73315d38d1eb3c05747faea1",
+                "response": "a3fad978b04f4a735483945479b93b106b180a07be4b410acc5e517ce105bdba",
+                "logits": "95a2581fcf9b97d7ff55f6144850f81969a5303341168bfdba07f3c99265a3c4",
+                "gradients": "32d674a79d2ace87eda1256b43bbff882bc5e65cf07d0a67843006707d69170d",
+                "state": "17294ee3a2e4b6969937c4e79d883e8e951b47039bea260757556aeb248b62a6"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4960,
+              "response_bytes": 4397650,
+              "rpc_seconds": 3.8200860910000074
+            },
+            "serving_peak_bytes": 3257970176,
+            "server_peak_bytes": 3257970176,
+            "audit": {
+              "input": "c8fa7a77a33af48cf5c7803c346295cbddf6a11e73315d38d1eb3c05747faea1",
+              "response": "a3fad978b04f4a735483945479b93b106b180a07be4b410acc5e517ce105bdba",
+              "logits": "95a2581fcf9b97d7ff55f6144850f81969a5303341168bfdba07f3c99265a3c4",
+              "gradients": "32d674a79d2ace87eda1256b43bbff882bc5e65cf07d0a67843006707d69170d",
+              "state": "17294ee3a2e4b6969937c4e79d883e8e951b47039bea260757556aeb248b62a6",
+              "installed": "b3e8cf40021844b426a72a7a7ebeef8a59e3b884907306611bb8eca84ea27a9e"
+            }
+          },
+          {
+            "seconds": 4.8510954170000105,
+            "cpu": 1.3458161400000002,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.30667785899999,
+                "process_cpu_seconds": 1.3068362570000005
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5263687180000147,
+                "process_cpu_seconds": 0.01449035499999951
+              },
+              "install": {
+                "wall_seconds": 0.009708623999983956,
+                "process_cpu_seconds": 0.009709404000002309
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3632,
+              "log_write_bytes": 3632,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0018578799999886542,
+                  "process_cpu_seconds": 0.0004148100000005428
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0736753859999908,
+                  "process_cpu_seconds": 0.07377060600000007
+                },
+                "replay": {
+                  "wall_seconds": 1.3487828240000113,
+                  "process_cpu_seconds": 1.3490959320000009
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9237845819999961,
+                  "process_cpu_seconds": 1.9242549160000006
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07596367299998974,
+                  "process_cpu_seconds": 0.05927916099999919
+                }
+              },
+              "cpu": 3.406877315000001,
+              "peak_bytes": 7221368320,
+              "audit": {
+                "input": "95832a9fd9ca77111e85a7733b874cbbcff48fcb43d26d1371d9ca0081906384",
+                "response": "89f29feeb54dca6630d30bf926eb892a9d7f8eb220027da8f418b179bd9637cf",
+                "logits": "f85f36a0705c218e340702fac3104227e6334553bfe8845ae05d61e98f2daee4",
+                "gradients": "7aecdad93ea3bc643d2cd54aef1c1405d2b91509276788aa522e7ff80bdeac58",
+                "state": "838025b605aa1611fda64ce99294f843a86c6ca4092ce623ab932756ec2e38bb"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397650,
+              "rpc_seconds": 3.5260271910000256
+            },
+            "serving_peak_bytes": 3232301056,
+            "server_peak_bytes": 3232301056,
+            "audit": {
+              "input": "95832a9fd9ca77111e85a7733b874cbbcff48fcb43d26d1371d9ca0081906384",
+              "response": "89f29feeb54dca6630d30bf926eb892a9d7f8eb220027da8f418b179bd9637cf",
+              "logits": "f85f36a0705c218e340702fac3104227e6334553bfe8845ae05d61e98f2daee4",
+              "gradients": "7aecdad93ea3bc643d2cd54aef1c1405d2b91509276788aa522e7ff80bdeac58",
+              "state": "838025b605aa1611fda64ce99294f843a86c6ca4092ce623ab932756ec2e38bb",
+              "installed": "f3d82dc214fe9087aef227b4e5d86ac75ff211db1205288bef3d5c368284f789"
+            }
+          },
+          {
+            "seconds": 4.850217508000014,
+            "cpu": 1.3470060400000001,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.307658138000022,
+                "process_cpu_seconds": 1.307973017000002
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5243942960000254,
+                "process_cpu_seconds": 0.01441787499999947
+              },
+              "install": {
+                "wall_seconds": 0.009831808000001274,
+                "process_cpu_seconds": 0.009832942999999261
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3586,
+              "log_write_bytes": 3586,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0019912420000309794,
+                  "process_cpu_seconds": 0.0004052909999998633
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07390749000001051,
+                  "process_cpu_seconds": 0.07395248699999968
+                },
+                "replay": {
+                  "wall_seconds": 1.345170765999967,
+                  "process_cpu_seconds": 1.345500679999999
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9233308040000452,
+                  "process_cpu_seconds": 1.923652526999998
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0766797950000182,
+                  "process_cpu_seconds": 0.05949941100000089
+                }
+              },
+              "cpu": 3.4030718760000003,
+              "peak_bytes": 7273067520,
+              "audit": {
+                "input": "1b1e0b9b9a437c58dfba3e1b2ea7b2ca251b4e631d9dea40e85e2d98f6484359",
+                "response": "e07279fe6cf50220d0cb870285e60ee224365285446efe78ca1d34f46337090e",
+                "logits": "0e295d4a7e1c81c3781b833dca05463dd9e259f3d4e6c792a313473e9757aeb6",
+                "gradients": "f7f20b71ac6298935fa6b64750e2aa7aecdac892350d6eacf4507f77d3e21ca6",
+                "state": "220e4f571d423acd1b503aba1f3bfbc4de0144015a5b2a7e592ee31e2e4dd77d"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397650,
+              "rpc_seconds": 3.524052611000002
+            },
+            "serving_peak_bytes": 3234016256,
+            "server_peak_bytes": 3234016256,
+            "audit": {
+              "input": "1b1e0b9b9a437c58dfba3e1b2ea7b2ca251b4e631d9dea40e85e2d98f6484359",
+              "response": "e07279fe6cf50220d0cb870285e60ee224365285446efe78ca1d34f46337090e",
+              "logits": "0e295d4a7e1c81c3781b833dca05463dd9e259f3d4e6c792a313473e9757aeb6",
+              "gradients": "f7f20b71ac6298935fa6b64750e2aa7aecdac892350d6eacf4507f77d3e21ca6",
+              "state": "220e4f571d423acd1b503aba1f3bfbc4de0144015a5b2a7e592ee31e2e4dd77d",
+              "installed": "1c794eff7c49ce9e37bd9e5d03a7bac248bb8d17cc07cd8175527ada12f90ebc"
+            }
+          },
+          {
+            "seconds": 4.8528153729999985,
+            "cpu": 1.3470131999999992,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3074656310000137,
+                "process_cpu_seconds": 1.3077866759999992
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.527334610999958,
+                "process_cpu_seconds": 0.014788494000001151
+              },
+              "install": {
+                "wall_seconds": 0.009677544999988186,
+                "process_cpu_seconds": 0.009678313999998522
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3383,
+              "log_write_bytes": 3383,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0026651719999790657,
+                  "process_cpu_seconds": 0.000513170000001395
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07405503799998314,
+                  "process_cpu_seconds": 0.07408830600000016
+                },
+                "replay": {
+                  "wall_seconds": 1.3470796139999948,
+                  "process_cpu_seconds": 1.3474633009999977
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9224739599999907,
+                  "process_cpu_seconds": 1.9227813870000006
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07801142600004596,
+                  "process_cpu_seconds": 0.060085980000000205
+                }
+              },
+              "cpu": 3.405000133999998,
+              "peak_bytes": 7082094080,
+              "audit": {
+                "input": "c7be7a9c712cf7890d3b1c6e85b9bc7db13c5b89366b73ea3f84093522cd3fcd",
+                "response": "1b685282f62e76da4c7e98ac59ac8e44f52712bac71bd7866ee1da20f2cde456",
+                "logits": "586d5bb54a9b2959a46cb63dadab017b11d7a1a8d07d3e71a8c9bfc463993999",
+                "gradients": "4765313422d86b1a14ff7ac51876b97fa9f6614fd74b4a857e187ab992b64af3",
+                "state": "1f44298839981ec68a65a0460024f37391b78ce78eaf8eb15706aaab901b7406"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4320,
+              "response_bytes": 4397650,
+              "rpc_seconds": 3.526969455000028
+            },
+            "serving_peak_bytes": 3229253632,
+            "server_peak_bytes": 3229253632,
+            "audit": {
+              "input": "c7be7a9c712cf7890d3b1c6e85b9bc7db13c5b89366b73ea3f84093522cd3fcd",
+              "response": "1b685282f62e76da4c7e98ac59ac8e44f52712bac71bd7866ee1da20f2cde456",
+              "logits": "586d5bb54a9b2959a46cb63dadab017b11d7a1a8d07d3e71a8c9bfc463993999",
+              "gradients": "4765313422d86b1a14ff7ac51876b97fa9f6614fd74b4a857e187ab992b64af3",
+              "state": "1f44298839981ec68a65a0460024f37391b78ce78eaf8eb15706aaab901b7406",
+              "installed": "5091600fe23c77001c0f50663029bbce88990d5b594a992048d07fba62da857e"
+            }
+          },
+          {
+            "seconds": 4.954012695000017,
+            "cpu": 1.3485321420000034,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3091931870000053,
+                "process_cpu_seconds": 1.309531966999998
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.6267340640000043,
+                "process_cpu_seconds": 0.014449966000000813
+              },
+              "install": {
+                "wall_seconds": 0.009694486999990204,
+                "process_cpu_seconds": 0.009695474000004367
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3172,
+              "log_write_bytes": 3172,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0021063840000010714,
+                  "process_cpu_seconds": 0.0004427400000004411
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07445275500003845,
+                  "process_cpu_seconds": 0.07450152599999882
+                },
+                "replay": {
+                  "wall_seconds": 1.4425800480000248,
+                  "process_cpu_seconds": 1.4429357960000004
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9236455679999835,
+                  "process_cpu_seconds": 1.9239903070000004
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08103350800001863,
+                  "process_cpu_seconds": 0.060433970999998365
+                }
+              },
+              "cpu": 3.5024044200000013,
+              "peak_bytes": 6674213888,
+              "audit": {
+                "input": "7845a70c1210ecabc4183413401d3acdad089c50ca657942de8e6ad4c7748bcf",
+                "response": "f88d07ccc4b02c4b000fc580eb9768cedb1e085e788a558e0a0574272a63da21",
+                "logits": "2d3607d42b92c77a1562d34e4e3b2127b73439af1daffc89fd9034171d629281",
+                "gradients": "f03d393589cac2ba978f5206c4432c90cb5c4d34bae3964b61de329081981674",
+                "state": "52bffd8de901f4f555f3412cf809942cf0379d68713a06d945767c42b0c2ca37"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4128,
+              "response_bytes": 4397650,
+              "rpc_seconds": 3.626362838000034
+            },
+            "serving_peak_bytes": 3222296064,
+            "server_peak_bytes": 3222296064,
+            "audit": {
+              "input": "7845a70c1210ecabc4183413401d3acdad089c50ca657942de8e6ad4c7748bcf",
+              "response": "f88d07ccc4b02c4b000fc580eb9768cedb1e085e788a558e0a0574272a63da21",
+              "logits": "2d3607d42b92c77a1562d34e4e3b2127b73439af1daffc89fd9034171d629281",
+              "gradients": "f03d393589cac2ba978f5206c4432c90cb5c4d34bae3964b61de329081981674",
+              "state": "52bffd8de901f4f555f3412cf809942cf0379d68713a06d945767c42b0c2ca37",
+              "installed": "8ff3c9a766ea8de1fd5e60cb4a275a929298ff6d8268ba68b52cba06696d839b"
+            }
+          },
+          {
+            "seconds": 4.854709840999988,
+            "cpu": 1.346045291000003,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3067467309999756,
+                "process_cpu_seconds": 1.3071037359999949
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.529914247000022,
+                "process_cpu_seconds": 0.014454174999997349
+              },
+              "install": {
+                "wall_seconds": 0.009658266000030835,
+                "process_cpu_seconds": 0.00965948399999661
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3115,
+              "log_write_bytes": 3115,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0021136540000270543,
+                  "process_cpu_seconds": 0.00042832000000103676
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07434312200001614,
+                  "process_cpu_seconds": 0.07434519599999945
+                },
+                "replay": {
+                  "wall_seconds": 1.3481148139999846,
+                  "process_cpu_seconds": 1.348496762
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9280044180000004,
+                  "process_cpu_seconds": 1.9283363080000022
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07547228699996822,
+                  "process_cpu_seconds": 0.06098422099999823
+                }
+              },
+              "cpu": 3.4126545370000017,
+              "peak_bytes": 6774238208,
+              "audit": {
+                "input": "a6660c6072fa5590ac68e3d70c2ebc8d4e0e762670652d9c5a6668b88d31d8b8",
+                "response": "5ba9540fa6bc1b609988b7064f5846cbfc6bc783e6b2c92eedd98877542f41a0",
+                "logits": "fec30a1fc49a9d866f16681f8afcc473efe3f017f3c641fd71ce5daf82b010e3",
+                "gradients": "7ef9a4994318b68e04866670feb1812568228662bfe312f59a5abf943491dfcb",
+                "state": "925752d139a8b4b1deef55dbf2b57d94ed97ec3ff76c98c201352ad9c9e16f4a"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4064,
+              "response_bytes": 4397650,
+              "rpc_seconds": 3.529559311000014
+            },
+            "serving_peak_bytes": 3223457280,
+            "server_peak_bytes": 3223457280,
+            "audit": {
+              "input": "a6660c6072fa5590ac68e3d70c2ebc8d4e0e762670652d9c5a6668b88d31d8b8",
+              "response": "5ba9540fa6bc1b609988b7064f5846cbfc6bc783e6b2c92eedd98877542f41a0",
+              "logits": "fec30a1fc49a9d866f16681f8afcc473efe3f017f3c641fd71ce5daf82b010e3",
+              "gradients": "7ef9a4994318b68e04866670feb1812568228662bfe312f59a5abf943491dfcb",
+              "state": "925752d139a8b4b1deef55dbf2b57d94ed97ec3ff76c98c201352ad9c9e16f4a",
+              "installed": "c5c08b0f3afee45bac8d0d10aecb37ff035e5290cc5d11fce0c263cead8fa4d2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "shape": "16",
+      "mode": "timing",
+      "repeat": 0,
+      "arms": {
+        "offline": [
+          {
+            "seconds": 4.807324333999986,
+            "cpu": 1.3337673569999993,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.308590129000038,
+                "process_cpu_seconds": 1.3089666879999982
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.488692412999967,
+                "process_cpu_seconds": 0.014766144999995845
+              },
+              "install": {
+                "wall_seconds": 0.009692007000012381,
+                "process_cpu_seconds": 0.009693134000002601
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4000,
+              "log_write_bytes": 4000,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002098084000010658,
+                  "process_cpu_seconds": 0.0004576009999972541
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07451144099997009,
+                  "process_cpu_seconds": 0.07451486699999776
+                },
+                "replay": {
+                  "wall_seconds": 1.3471608489999767,
+                  "process_cpu_seconds": 1.3475514010000005
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9301520220000157,
+                  "process_cpu_seconds": 1.9304677990000023
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08240152899998066,
+                  "process_cpu_seconds": 0.061944150999998726
+                }
+              },
+              "cpu": 3.415001798999999,
+              "peak_bytes": 8473892864,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4960,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.4884130490000302
+            },
+            "serving_peak_bytes": 3257970176,
+            "server_peak_bytes": 3257970176
+          },
+          {
+            "seconds": 4.7929944419999515,
+            "cpu": 1.3335152860000008,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3081555190000245,
+                "process_cpu_seconds": 1.3083453469999995
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.4747665079999592,
+                "process_cpu_seconds": 0.015103315000004613
+              },
+              "install": {
+                "wall_seconds": 0.009703848000015114,
+                "process_cpu_seconds": 0.00970485400000598
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3632,
+              "log_write_bytes": 3632,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0021119030000136263,
+                  "process_cpu_seconds": 0.00040036999999415457
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0732722110000168,
+                  "process_cpu_seconds": 0.0732745159999979
+                },
+                "replay": {
+                  "wall_seconds": 1.3461719730000254,
+                  "process_cpu_seconds": 1.346491921000002
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9247404999999844,
+                  "process_cpu_seconds": 1.9251129469999952
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08075075599998627,
+                  "process_cpu_seconds": 0.061337551000001156
+                }
+              },
+              "cpu": 3.4066802250000023,
+              "peak_bytes": 7221368320,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.4745074850000037
+            },
+            "serving_peak_bytes": 3232301056,
+            "server_peak_bytes": 3232301056
+          },
+          {
+            "seconds": 4.821619107999993,
+            "cpu": 1.335729587000003,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.308918181000024,
+                "process_cpu_seconds": 1.309122918
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5023987480000187,
+                "process_cpu_seconds": 0.016310875000002056
+              },
+              "install": {
+                "wall_seconds": 0.009950972000012825,
+                "process_cpu_seconds": 0.009951963999995428
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3586,
+              "log_write_bytes": 3586,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002138644000012846,
+                  "process_cpu_seconds": 0.0003837000000004309
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07431363200004171,
+                  "process_cpu_seconds": 0.07431589699999819
+                },
+                "replay": {
+                  "wall_seconds": 1.3487169580000113,
+                  "process_cpu_seconds": 1.349016652000003
+                },
+                "backward_step": {
+                  "wall_seconds": 1.942429431999983,
+                  "process_cpu_seconds": 1.9429287439999996
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08369977400002426,
+                  "process_cpu_seconds": 0.06227959200000299
+                }
+              },
+              "cpu": 3.4289865450000008,
+              "peak_bytes": 7273067520,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.50211789399998
+            },
+            "serving_peak_bytes": 3234016256,
+            "server_peak_bytes": 3234016256
+          },
+          {
+            "seconds": 4.940666529999987,
+            "cpu": 1.3517636119999992,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.326000893000014,
+                "process_cpu_seconds": 1.3262830529999974
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.6046344139999746,
+                "process_cpu_seconds": 0.015454994999998917
+              },
+              "install": {
+                "wall_seconds": 0.009691798999995171,
+                "process_cpu_seconds": 0.009697543999998004
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3383,
+              "log_write_bytes": 3383,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0019802319999939755,
+                  "process_cpu_seconds": 0.00039577999999806934
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07382013599999482,
+                  "process_cpu_seconds": 0.07387558599999977
+                },
+                "replay": {
+                  "wall_seconds": 1.4273923709999963,
+                  "process_cpu_seconds": 1.4232154979999976
+                },
+                "backward_step": {
+                  "wall_seconds": 1.956334197999979,
+                  "process_cpu_seconds": 1.9567882670000003
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.09427325500001871,
+                  "process_cpu_seconds": 0.06092192200000568
+                }
+              },
+              "cpu": 3.5152591530000024,
+              "peak_bytes": 7082094080,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4320,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.604353898999989
+            },
+            "serving_peak_bytes": 3229253632,
+            "server_peak_bytes": 3229253632
+          },
+          {
+            "seconds": 5.050594741999987,
+            "cpu": 1.3833027239999964,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3580582430000163,
+                "process_cpu_seconds": 1.3581138229999965
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.6824866679999673,
+                "process_cpu_seconds": 0.015144835999997497
+              },
+              "install": {
+                "wall_seconds": 0.00969134600001098,
+                "process_cpu_seconds": 0.009692344000001185
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3172,
+              "log_write_bytes": 3172,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002176825999981702,
+                  "process_cpu_seconds": 0.0003750700000040297
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0743434219999699,
+                  "process_cpu_seconds": 0.07434603699999798
+                },
+                "replay": {
+                  "wall_seconds": 1.3659948569999756,
+                  "process_cpu_seconds": 1.3663672070000032
+                },
+                "backward_step": {
+                  "wall_seconds": 2.0608039379999923,
+                  "process_cpu_seconds": 2.0610982469999968
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.12762796399999843,
+                  "process_cpu_seconds": 0.08174088799999879
+                }
+              },
+              "cpu": 3.5839925490000013,
+              "peak_bytes": 6674213888,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4128,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.6822233839999967
+            },
+            "serving_peak_bytes": 3222296064,
+            "server_peak_bytes": 3222296064
+          },
+          {
+            "seconds": 4.999389511999993,
+            "cpu": 1.5046251569999995,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.4800617610000018,
+                "process_cpu_seconds": 1.480200277999998
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5091456369999605,
+                "process_cpu_seconds": 0.014248676000001126
+              },
+              "install": {
+                "wall_seconds": 0.009861099000033846,
+                "process_cpu_seconds": 0.009862482999999145
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3115,
+              "log_write_bytes": 3115,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0020583129999636185,
+                  "process_cpu_seconds": 0.00044156099999526077
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07395926200001668,
+                  "process_cpu_seconds": 0.07403009600000132
+                },
+                "replay": {
+                  "wall_seconds": 1.3658772489999933,
+                  "process_cpu_seconds": 1.3663139280000038
+                },
+                "backward_step": {
+                  "wall_seconds": 1.932982304999996,
+                  "process_cpu_seconds": 1.9335198200000008
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08032819499999277,
+                  "process_cpu_seconds": 0.06370957200000049
+                }
+              },
+              "cpu": 3.438102266999998,
+              "peak_bytes": 6774238208,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4064,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5088714330000244
+            },
+            "serving_peak_bytes": 3223457280,
+            "server_peak_bytes": 3223457280
+          }
+        ],
+        "online": [
+          {
+            "seconds": 3.2630411889999777,
+            "cpu": 3.2637648830000003,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3916791799999828,
+                "process_cpu_seconds": 1.392167735000001
+              },
+              "backward_step": {
+                "wall_seconds": 1.871110095000006,
+                "process_cpu_seconds": 1.8713529079999986
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 8473895424,
+            "server_peak_bytes": 8473895424
+          },
+          {
+            "seconds": 3.253704368000001,
+            "cpu": 3.2545304020000003,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3915337180000051,
+                "process_cpu_seconds": 1.3920902569999996
+              },
+              "backward_step": {
+                "wall_seconds": 1.861932825999986,
+                "process_cpu_seconds": 1.8622110250000006
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7221370880,
+            "server_peak_bytes": 7221370880
+          },
+          {
+            "seconds": 3.2603969489999827,
+            "cpu": 3.261302473999997,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3995081680000112,
+                "process_cpu_seconds": 1.4000784090000025
+              },
+              "backward_step": {
+                "wall_seconds": 1.860651947000008,
+                "process_cpu_seconds": 1.8609958550000059
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7273070080,
+            "server_peak_bytes": 7273070080
+          },
+          {
+            "seconds": 3.260685656000021,
+            "cpu": 3.2615451449999995,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3932865720000223,
+                "process_cpu_seconds": 1.3937910690000024
+              },
+              "backward_step": {
+                "wall_seconds": 1.8671584209999992,
+                "process_cpu_seconds": 1.8675229460000011
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7082096640,
+            "server_peak_bytes": 7082096640
+          },
+          {
+            "seconds": 3.257680615999959,
+            "cpu": 3.258302602999997,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3911514160000138,
+                "process_cpu_seconds": 1.391445626999996
+              },
+              "backward_step": {
+                "wall_seconds": 1.8663151480000124,
+                "process_cpu_seconds": 1.8666529159999996
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6674216448,
+            "server_peak_bytes": 6674216448
+          },
+          {
+            "seconds": 3.247777295999981,
+            "cpu": 3.2486451189999954,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.388327013000037,
+                "process_cpu_seconds": 1.3889283950000006
+              },
+              "backward_step": {
+                "wall_seconds": 1.8592170699999997,
+                "process_cpu_seconds": 1.8594918340000035
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6774240768,
+            "server_peak_bytes": 6774240768
+          }
+        ]
+      }
+    },
+    {
+      "shape": "16",
+      "mode": "timing",
+      "repeat": 1,
+      "arms": {
+        "online": [
+          {
+            "seconds": 3.2442641939999817,
+            "cpu": 3.2450832480000003,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3853216379999935,
+                "process_cpu_seconds": 1.3858383849999996
+              },
+              "backward_step": {
+                "wall_seconds": 1.85871726299996,
+                "process_cpu_seconds": 1.859027832999999
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 8473895424,
+            "server_peak_bytes": 8473895424
+          },
+          {
+            "seconds": 3.2478187770000204,
+            "cpu": 3.2488972099999955,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3878732559999776,
+                "process_cpu_seconds": 1.3884205260000044
+              },
+              "backward_step": {
+                "wall_seconds": 1.8597352980000323,
+                "process_cpu_seconds": 1.8602752139999978
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7221370880,
+            "server_peak_bytes": 7221370880
+          },
+          {
+            "seconds": 3.24565189599997,
+            "cpu": 3.246329029000009,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.386710432999962,
+                "process_cpu_seconds": 1.3870455360000022
+              },
+              "backward_step": {
+                "wall_seconds": 1.8587159299999598,
+                "process_cpu_seconds": 1.8590670829999993
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7273070080,
+            "server_peak_bytes": 7273070080
+          },
+          {
+            "seconds": 3.2540925920000063,
+            "cpu": 3.25515009099999,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3958783799999992,
+                "process_cpu_seconds": 1.396428708000002
+              },
+              "backward_step": {
+                "wall_seconds": 1.8579892589999645,
+                "process_cpu_seconds": 1.8585051630000038
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7082096640,
+            "server_peak_bytes": 7082096640
+          },
+          {
+            "seconds": 3.2451847879999605,
+            "cpu": 3.246242277999997,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.387611124999978,
+                "process_cpu_seconds": 1.3881866349999967
+              },
+              "backward_step": {
+                "wall_seconds": 1.8573311079999826,
+                "process_cpu_seconds": 1.8578226430000058
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6674216448,
+            "server_peak_bytes": 6674216448
+          },
+          {
+            "seconds": 3.2446413589999565,
+            "cpu": 3.2456157990000065,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.386002091000023,
+                "process_cpu_seconds": 1.3865756849999968
+              },
+              "backward_step": {
+                "wall_seconds": 1.8584114349999936,
+                "process_cpu_seconds": 1.8588228130000033
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6774240768,
+            "server_peak_bytes": 6774240768
+          }
+        ],
+        "offline": [
+          {
+            "seconds": 4.858445805000031,
+            "cpu": 1.3305686550000075,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.306159148000006,
+                "process_cpu_seconds": 1.3065150469999907
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5422224159999587,
+                "process_cpu_seconds": 0.013955594000009341
+              },
+              "install": {
+                "wall_seconds": 0.009697296000013012,
+                "process_cpu_seconds": 0.009740144000005557
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4000,
+              "log_write_bytes": 4000,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002183564999995724,
+                  "process_cpu_seconds": 0.0005836810000019454
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08082698599997684,
+                  "process_cpu_seconds": 0.08082869900000134
+                },
+                "replay": {
+                  "wall_seconds": 1.363460947999954,
+                  "process_cpu_seconds": 1.3642193380000052
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9654152890000205,
+                  "process_cpu_seconds": 1.9663921310000063
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07629360200002111,
+                  "process_cpu_seconds": 0.06046611099999666
+                }
+              },
+              "cpu": 3.4725585899999984,
+              "peak_bytes": 8482609152,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4960,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5419417819999808
+            },
+            "serving_peak_bytes": 3257970176,
+            "server_peak_bytes": 3257970176
+          },
+          {
+            "seconds": 4.838768089000041,
+            "cpu": 1.3288648639999963,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3045088490000012,
+                "process_cpu_seconds": 1.3048033550000042
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5242660989999877,
+                "process_cpu_seconds": 0.014074065000002633
+              },
+              "install": {
+                "wall_seconds": 0.009643975000017235,
+                "process_cpu_seconds": 0.009645302999999217
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3632,
+              "log_write_bytes": 3632,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.001989582000021528,
+                  "process_cpu_seconds": 0.00043739000000186934
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08625690300004862,
+                  "process_cpu_seconds": 0.0863184510000039
+                },
+                "replay": {
+                  "wall_seconds": 1.3571170849999703,
+                  "process_cpu_seconds": 1.357766894000001
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9527048030000174,
+                  "process_cpu_seconds": 1.9535066380000004
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07570637300000271,
+                  "process_cpu_seconds": 0.06015088200000207
+                }
+              },
+              "cpu": 3.4582471249999998,
+              "peak_bytes": 7230084608,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.523989424999968
+            },
+            "serving_peak_bytes": 3232301056,
+            "server_peak_bytes": 3232301056
+          },
+          {
+            "seconds": 4.826279424999996,
+            "cpu": 1.3240630620000076,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.2995805730000143,
+                "process_cpu_seconds": 1.2997784639999992
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5166970010000114,
+                "process_cpu_seconds": 0.014288815000000454
+              },
+              "install": {
+                "wall_seconds": 0.0096889659999988,
+                "process_cpu_seconds": 0.009690462999998317
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3586,
+              "log_write_bytes": 3586,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0021277039999745284,
+                  "process_cpu_seconds": 0.0004639100000005669
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07955246500000612,
+                  "process_cpu_seconds": 0.0796245179999957
+                },
+                "replay": {
+                  "wall_seconds": 1.3552832060000242,
+                  "process_cpu_seconds": 1.3559558440000004
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9504586769999719,
+                  "process_cpu_seconds": 1.9511944770000014
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07893550500000401,
+                  "process_cpu_seconds": 0.05999991099999846
+                }
+              },
+              "cpu": 3.4473041699999953,
+              "peak_bytes": 7281783808,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.516425566999999
+            },
+            "serving_peak_bytes": 3234016256,
+            "server_peak_bytes": 3234016256
+          },
+          {
+            "seconds": 4.866487925000001,
+            "cpu": 1.332578734000009,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3083044280000422,
+                "process_cpu_seconds": 1.3086038370000068
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5481314159999897,
+                "process_cpu_seconds": 0.013928624000001832
+              },
+              "install": {
+                "wall_seconds": 0.009679484999992383,
+                "process_cpu_seconds": 0.009681052999994222
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3383,
+              "log_write_bytes": 3383,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.001966751999987082,
+                  "process_cpu_seconds": 0.0004480400000019813
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07799744999999803,
+                  "process_cpu_seconds": 0.07798883800000311
+                },
+                "replay": {
+                  "wall_seconds": 1.3604288989999986,
+                  "process_cpu_seconds": 1.3611869050000038
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9741752609999708,
+                  "process_cpu_seconds": 1.9751940749999974
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08345099799998934,
+                  "process_cpu_seconds": 0.060936241000007385
+                }
+              },
+              "cpu": 3.475823298999998,
+              "peak_bytes": 7090810368,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4320,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.547868651999977
+            },
+            "serving_peak_bytes": 3229253632,
+            "server_peak_bytes": 3229253632
+          },
+          {
+            "seconds": 4.863537390000033,
+            "cpu": 1.3293686349999945,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.305244732999995,
+                "process_cpu_seconds": 1.3055188560000062
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5483326859999806,
+                "process_cpu_seconds": 0.013896635999998352
+              },
+              "install": {
+                "wall_seconds": 0.00960132599999497,
+                "process_cpu_seconds": 0.009602392999994436
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3172,
+              "log_write_bytes": 3172,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002199715999950058,
+                  "process_cpu_seconds": 0.0004396699999915654
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07739758300004951,
+                  "process_cpu_seconds": 0.07745649800000365
+                },
+                "replay": {
+                  "wall_seconds": 1.3739502239999979,
+                  "process_cpu_seconds": 1.3747353099999913
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9656349289999753,
+                  "process_cpu_seconds": 1.9666889229999924
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0756726739999749,
+                  "process_cpu_seconds": 0.06188795299999583
+                }
+              },
+              "cpu": 3.481273434000002,
+              "peak_bytes": 6682930176,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4128,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5480752720000055
+            },
+            "serving_peak_bytes": 3222296064,
+            "server_peak_bytes": 3222296064
+          },
+          {
+            "seconds": 4.845834004999972,
+            "cpu": 1.3325372350000038,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3083895210000378,
+                "process_cpu_seconds": 1.3086726470000087
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.527466191999963,
+                "process_cpu_seconds": 0.013891544999992789
+              },
+              "install": {
+                "wall_seconds": 0.009659796999983428,
+                "process_cpu_seconds": 0.009661052999987874
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3115,
+              "log_write_bytes": 3115,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002085694000015792,
+                  "process_cpu_seconds": 0.0005089209999908917
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07877154499999506,
+                  "process_cpu_seconds": 0.0788374880000049
+                },
+                "replay": {
+                  "wall_seconds": 1.3615435140000045,
+                  "process_cpu_seconds": 1.3622792860000033
+                },
+                "backward_step": {
+                  "wall_seconds": 1.960084449999954,
+                  "process_cpu_seconds": 1.9610092810000026
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07546472199999243,
+                  "process_cpu_seconds": 0.060603870999997866
+                }
+              },
+              "cpu": 3.4633037770000072,
+              "peak_bytes": 6782954496,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4064,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5271960790000207
+            },
+            "serving_peak_bytes": 3223457280,
+            "server_peak_bytes": 3223457280
+          }
+        ]
+      }
+    },
+    {
+      "shape": "16",
+      "mode": "timing",
+      "repeat": 2,
+      "arms": {
+        "offline": [
+          {
+            "seconds": 4.860535029999994,
+            "cpu": 1.3354242469999917,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3094688509999628,
+                "process_cpu_seconds": 1.3097844569999921
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5411026380000408,
+                "process_cpu_seconds": 0.015682467000004863
+              },
+              "install": {
+                "wall_seconds": 0.009638495999979568,
+                "process_cpu_seconds": 0.009639563000007456
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4000,
+              "log_write_bytes": 4000,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0021908060000441765,
+                  "process_cpu_seconds": 0.0005328499999990299
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0783090369999968,
+                  "process_cpu_seconds": 0.0783700579999902
+                },
+                "replay": {
+                  "wall_seconds": 1.3589869730000146,
+                  "process_cpu_seconds": 1.3596095049999946
+                },
+                "backward_step": {
+                  "wall_seconds": 1.96808082900003,
+                  "process_cpu_seconds": 1.9689242940000042
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07922130200000765,
+                  "process_cpu_seconds": 0.06023097000000632
+                }
+              },
+              "cpu": 3.4677394469999996,
+              "peak_bytes": 8491325440,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4960,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5408378440000092
+            },
+            "serving_peak_bytes": 3257970176,
+            "server_peak_bytes": 3257970176
+          },
+          {
+            "seconds": 4.8814852750000455,
+            "cpu": 1.333738076000003,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3082354969999983,
+                "process_cpu_seconds": 1.3085001169999941
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5632511769999837,
+                "process_cpu_seconds": 0.015246404999999186
+              },
+              "install": {
+                "wall_seconds": 0.009680446000004395,
+                "process_cpu_seconds": 0.009681753999998932
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3632,
+              "log_write_bytes": 3632,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0021201440000027105,
+                  "process_cpu_seconds": 0.0005116899999961788
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08011481599999115,
+                  "process_cpu_seconds": 0.08013068799999701
+                },
+                "replay": {
+                  "wall_seconds": 1.3809363180000105,
+                  "process_cpu_seconds": 1.3815866340000014
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9561235659999738,
+                  "process_cpu_seconds": 1.957020619000005
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.09115818600002967,
+                  "process_cpu_seconds": 0.06152870000001087
+                }
+              },
+              "cpu": 3.480847811000004,
+              "peak_bytes": 7238800896,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.562971742000002
+            },
+            "serving_peak_bytes": 3232301056,
+            "server_peak_bytes": 3232301056
+          },
+          {
+            "seconds": 4.86840823700004,
+            "cpu": 1.3334511670000069,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3080441930000006,
+                "process_cpu_seconds": 1.308341458000001
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5503767430000153,
+                "process_cpu_seconds": 0.015128184999994687
+              },
+              "install": {
+                "wall_seconds": 0.00967261599998892,
+                "process_cpu_seconds": 0.009673914000003947
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3586,
+              "log_write_bytes": 3586,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0023650879999763674,
+                  "process_cpu_seconds": 0.0004343610000034914
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07835447799999429,
+                  "process_cpu_seconds": 0.07840823899999805
+                },
+                "replay": {
+                  "wall_seconds": 1.3712126400000102,
+                  "process_cpu_seconds": 1.3718823900000103
+                },
+                "backward_step": {
+                  "wall_seconds": 1.967777443999978,
+                  "process_cpu_seconds": 1.9686710019999936
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07568108499998516,
+                  "process_cpu_seconds": 0.06209723199999928
+                }
+              },
+              "cpu": 3.481557354000003,
+              "peak_bytes": 7290500096,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.550117198999999
+            },
+            "serving_peak_bytes": 3234016256,
+            "server_peak_bytes": 3234016256
+          },
+          {
+            "seconds": 4.860009160000004,
+            "cpu": 1.332594904000004,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3071975810000254,
+                "process_cpu_seconds": 1.3074769360000005
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5427853180000284,
+                "process_cpu_seconds": 0.015097975000003316
+              },
+              "install": {
+                "wall_seconds": 0.00968398699995987,
+                "process_cpu_seconds": 0.009685243000006949
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3383,
+              "log_write_bytes": 3383,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002068154000028244,
+                  "process_cpu_seconds": 0.00046070999999869855
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08514163799998187,
+                  "process_cpu_seconds": 0.08514385999998808
+                },
+                "replay": {
+                  "wall_seconds": 1.3630999689999612,
+                  "process_cpu_seconds": 1.363841807
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9640385540000125,
+                  "process_cpu_seconds": 1.9650973210000018
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07738090300000522,
+                  "process_cpu_seconds": 0.06052570200000673
+                }
+              },
+              "cpu": 3.475135960000003,
+              "peak_bytes": 7099526656,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4320,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5425221439999746
+            },
+            "serving_peak_bytes": 3229253632,
+            "server_peak_bytes": 3229253632
+          },
+          {
+            "seconds": 4.876447176999989,
+            "cpu": 1.3291680549999967,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3036625269999718,
+                "process_cpu_seconds": 1.303839305000011
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.562719886000025,
+                "process_cpu_seconds": 0.015270446999991805
+              },
+              "install": {
+                "wall_seconds": 0.00971420999997008,
+                "process_cpu_seconds": 0.009715273000011848
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3172,
+              "log_write_bytes": 3172,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.00205932300002587,
+                  "process_cpu_seconds": 0.0004473110000020597
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08378453599999602,
+                  "process_cpu_seconds": 0.08385767899999053
+                },
+                "replay": {
+                  "wall_seconds": 1.3746382659999767,
+                  "process_cpu_seconds": 1.3753001709999921
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9711564689999932,
+                  "process_cpu_seconds": 1.9718750450000044
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07792958099997804,
+                  "process_cpu_seconds": 0.06282097200001147
+                }
+              },
+              "cpu": 3.494368398000006,
+              "peak_bytes": 6691646464,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4128,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.56244381099998
+            },
+            "serving_peak_bytes": 3222296064,
+            "server_peak_bytes": 3222296064
+          },
+          {
+            "seconds": 4.831173612999976,
+            "cpu": 1.329618234999998,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3043526199999746,
+                "process_cpu_seconds": 1.304603936999996
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.516765937999992,
+                "process_cpu_seconds": 0.014965324000002056
+              },
+              "install": {
+                "wall_seconds": 0.009738029999994069,
+                "process_cpu_seconds": 0.009739284000005455
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3115,
+              "log_write_bytes": 3115,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0020328929999777756,
+                  "process_cpu_seconds": 0.00043646100000671595
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0806776599999921,
+                  "process_cpu_seconds": 0.08075840799999412
+                },
+                "replay": {
+                  "wall_seconds": 1.3561370009999791,
+                  "process_cpu_seconds": 1.3568669940000007
+                },
+                "backward_step": {
+                  "wall_seconds": 1.947454936999975,
+                  "process_cpu_seconds": 1.9484247369999963
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07945630099999335,
+                  "process_cpu_seconds": 0.06079306100001247
+                }
+              },
+              "cpu": 3.447344470999994,
+              "peak_bytes": 6791670784,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4064,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5165063240000336
+            },
+            "serving_peak_bytes": 3223457280,
+            "server_peak_bytes": 3223457280
+          }
+        ],
+        "online": [
+          {
+            "seconds": 3.2531175529999814,
+            "cpu": 3.253876492999993,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3899085639999953,
+                "process_cpu_seconds": 1.3902986659999925
+              },
+              "backward_step": {
+                "wall_seconds": 1.8629849550000017,
+                "process_cpu_seconds": 1.8633618960000007
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 8473895424,
+            "server_peak_bytes": 8473895424
+          },
+          {
+            "seconds": 3.253405866000037,
+            "cpu": 3.2541652510000034,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3935737399999653,
+                "process_cpu_seconds": 1.3939155579999891
+              },
+              "backward_step": {
+                "wall_seconds": 1.859571322000022,
+                "process_cpu_seconds": 1.859997693000011
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7221370880,
+            "server_peak_bytes": 7221370880
+          },
+          {
+            "seconds": 3.255148463000012,
+            "cpu": 3.2559286519999944,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.390967020000005,
+                "process_cpu_seconds": 1.391326136999993
+              },
+              "backward_step": {
+                "wall_seconds": 1.8639588799999842,
+                "process_cpu_seconds": 1.8643882949999977
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7273070080,
+            "server_peak_bytes": 7273070080
+          },
+          {
+            "seconds": 3.2560646389999874,
+            "cpu": 3.2568961820000055,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3902314100000126,
+                "process_cpu_seconds": 1.3905827559999864
+              },
+              "backward_step": {
+                "wall_seconds": 1.865574684999956,
+                "process_cpu_seconds": 1.8660634949999917
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7082096640,
+            "server_peak_bytes": 7082096640
+          },
+          {
+            "seconds": 3.252369483999985,
+            "cpu": 3.25297214199999,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.390188218999981,
+                "process_cpu_seconds": 1.3904777970000026
+              },
+              "backward_step": {
+                "wall_seconds": 1.8619398490000094,
+                "process_cpu_seconds": 1.8622614249999998
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6674216448,
+            "server_peak_bytes": 6674216448
+          },
+          {
+            "seconds": 3.2527485990000287,
+            "cpu": 3.2534390210000055,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.389925954999967,
+                "process_cpu_seconds": 1.3902340359999954
+              },
+              "backward_step": {
+                "wall_seconds": 1.8625925089999669,
+                "process_cpu_seconds": 1.8629836249999983
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6774240768,
+            "server_peak_bytes": 6774240768
+          }
+        ]
+      }
+    },
+    {
+      "shape": "16",
+      "mode": "timing",
+      "repeat": 3,
+      "arms": {
+        "online": [
+          {
+            "seconds": 3.251626471999998,
+            "cpu": 3.252380439999996,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.389579270000013,
+                "process_cpu_seconds": 1.3898997659999992
+              },
+              "backward_step": {
+                "wall_seconds": 1.8618208679999952,
+                "process_cpu_seconds": 1.8622628039999967
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 8473895424,
+            "server_peak_bytes": 8473895424
+          },
+          {
+            "seconds": 3.2491376539999806,
+            "cpu": 3.250000600000007,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3901170490000254,
+                "process_cpu_seconds": 1.3906191159999963
+              },
+              "backward_step": {
+                "wall_seconds": 1.8587728919999904,
+                "process_cpu_seconds": 1.8591433840000064
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7221370880,
+            "server_peak_bytes": 7221370880
+          },
+          {
+            "seconds": 3.2492687640000213,
+            "cpu": 3.2500152899999932,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3902820250000332,
+                "process_cpu_seconds": 1.3906722259999924
+              },
+              "backward_step": {
+                "wall_seconds": 1.8587437959999988,
+                "process_cpu_seconds": 1.8591089340000053
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7273070080,
+            "server_peak_bytes": 7273070080
+          },
+          {
+            "seconds": 3.350581623000039,
+            "cpu": 3.351358896000022,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.483374848999972,
+                "process_cpu_seconds": 1.483767408999995
+              },
+              "backward_step": {
+                "wall_seconds": 1.8669757499999946,
+                "process_cpu_seconds": 1.867369196999988
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 7082096640,
+            "server_peak_bytes": 7082096640
+          },
+          {
+            "seconds": 3.2532583459999955,
+            "cpu": 3.2539962309999737,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.390502959999992,
+                "process_cpu_seconds": 1.3907779560000222
+              },
+              "backward_step": {
+                "wall_seconds": 1.8625448630000392,
+                "process_cpu_seconds": 1.863016134999981
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6674216448,
+            "server_peak_bytes": 6674216448
+          },
+          {
+            "seconds": 3.253781874000026,
+            "cpu": 3.254483241999992,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3899254910000423,
+                "process_cpu_seconds": 1.3903004059999944
+              },
+              "backward_step": {
+                "wall_seconds": 1.8636392590000241,
+                "process_cpu_seconds": 1.863974896000002
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 6774240768,
+            "server_peak_bytes": 6774240768
+          }
+        ],
+        "offline": [
+          {
+            "seconds": 4.885687014999974,
+            "cpu": 1.3336135549999995,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.308328835999987,
+                "process_cpu_seconds": 1.3086343569999883
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5673476670000355,
+                "process_cpu_seconds": 0.014976273999991463
+              },
+              "install": {
+                "wall_seconds": 0.009717018000003463,
+                "process_cpu_seconds": 0.009718044000010195
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4000,
+              "log_write_bytes": 4000,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0021600150000153917,
+                  "process_cpu_seconds": 0.00048225100000820476
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08060108600000149,
+                  "process_cpu_seconds": 0.08060350899999946
+                },
+                "replay": {
+                  "wall_seconds": 1.3797182880000491,
+                  "process_cpu_seconds": 1.3803512520000112
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9725011609999683,
+                  "process_cpu_seconds": 1.9734108950000007
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07596479900001896,
+                  "process_cpu_seconds": 0.060818652999998335
+                }
+              },
+              "cpu": 3.495752969999998,
+              "peak_bytes": 8500041728,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4960,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5670794829999863
+            },
+            "serving_peak_bytes": 3257970176,
+            "server_peak_bytes": 3257970176
+          },
+          {
+            "seconds": 4.99881123900002,
+            "cpu": 1.3313334369999836,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3064893119999965,
+                "process_cpu_seconds": 1.3067896270000006
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.6823445759999913,
+                "process_cpu_seconds": 0.014572587000003523
+              },
+              "install": {
+                "wall_seconds": 0.009654336999972202,
+                "process_cpu_seconds": 0.009655373000015288
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3632,
+              "log_write_bytes": 3632,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0019861929999933636,
+                  "process_cpu_seconds": 0.0004055300000089801
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07933564400002524,
+                  "process_cpu_seconds": 0.07939877799999806
+                },
+                "replay": {
+                  "wall_seconds": 1.4770302700000002,
+                  "process_cpu_seconds": 1.4776859469999977
+                },
+                "backward_step": {
+                  "wall_seconds": 1.972228259000019,
+                  "process_cpu_seconds": 1.9730613049999874
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.10439269799996964,
+                  "process_cpu_seconds": 0.0618335529999996
+                }
+              },
+              "cpu": 3.592449313000003,
+              "peak_bytes": 7221368320,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.6820842019999986
+            },
+            "serving_peak_bytes": 3232301056,
+            "server_peak_bytes": 3232301056
+          },
+          {
+            "seconds": 4.868969616000015,
+            "cpu": 1.3316795449999859,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3068354640000166,
+                "process_cpu_seconds": 1.3070579080000186
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.552287542999977,
+                "process_cpu_seconds": 0.014753094000013789
+              },
+              "install": {
+                "wall_seconds": 0.009600635000026614,
+                "process_cpu_seconds": 0.009630503000011004
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3586,
+              "log_write_bytes": 3586,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0027081239999802165,
+                  "process_cpu_seconds": 0.00042087099998866506
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08529646900001353,
+                  "process_cpu_seconds": 0.0853596500000009
+                },
+                "replay": {
+                  "wall_seconds": 1.3758779429999777,
+                  "process_cpu_seconds": 1.3764555409999986
+                },
+                "backward_step": {
+                  "wall_seconds": 1.965267535999999,
+                  "process_cpu_seconds": 1.9660579130000002
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07575511599998208,
+                  "process_cpu_seconds": 0.06325680100000852
+                }
+              },
+              "cpu": 3.4916482760000065,
+              "peak_bytes": 7273067520,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4512,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5520352789999947
+            },
+            "serving_peak_bytes": 3234016256,
+            "server_peak_bytes": 3234016256
+          },
+          {
+            "seconds": 4.851552077999997,
+            "cpu": 1.329984214999996,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.305243958999995,
+                "process_cpu_seconds": 1.305500756000015
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.5362678380000148,
+                "process_cpu_seconds": 0.014449196000015263
+              },
+              "install": {
+                "wall_seconds": 0.009718737000014244,
+                "process_cpu_seconds": 0.00971966299999849
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3383,
+              "log_write_bytes": 3383,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0026448730000083742,
+                  "process_cpu_seconds": 0.00045523000000002867
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07647047599999723,
+                  "process_cpu_seconds": 0.07653438699999526
+                },
+                "replay": {
+                  "wall_seconds": 1.3664574509999738,
+                  "process_cpu_seconds": 1.3670909379999898
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9575020099999847,
+                  "process_cpu_seconds": 1.9583542900000026
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08342345900001646,
+                  "process_cpu_seconds": 0.062362610999997514
+                }
+              },
+              "cpu": 3.4648792560000032,
+              "peak_bytes": 7082094080,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4320,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.536006564000047
+            },
+            "serving_peak_bytes": 3229253632,
+            "server_peak_bytes": 3229253632
+          },
+          {
+            "seconds": 4.857754829999976,
+            "cpu": 1.3295686740000008,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.304611829999999,
+                "process_cpu_seconds": 1.3049370059999887
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.543200659999968,
+                "process_cpu_seconds": 0.014668764999981931
+              },
+              "install": {
+                "wall_seconds": 0.009621965999997428,
+                "process_cpu_seconds": 0.009649542999994765
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3172,
+              "log_write_bytes": 3172,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002146694999964893,
+                  "process_cpu_seconds": 0.00046068999999704374
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07614465099999279,
+                  "process_cpu_seconds": 0.07621436700000572
+                },
+                "replay": {
+                  "wall_seconds": 1.3646087710000074,
+                  "process_cpu_seconds": 1.365402496999991
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9686460010000246,
+                  "process_cpu_seconds": 1.9696413039999925
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08022388700004512,
+                  "process_cpu_seconds": 0.061501840999994783
+                }
+              },
+              "cpu": 3.4732850489999976,
+              "peak_bytes": 6674213888,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4128,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.5429364660000147
+            },
+            "serving_peak_bytes": 3222296064,
+            "server_peak_bytes": 3222296064
+          },
+          {
+            "seconds": 4.882955976999995,
+            "cpu": 1.3327348969999946,
+            "phases": {
+              "serve": {
+                "wall_seconds": 1.3074684430000048,
+                "process_cpu_seconds": 1.3077501279999808
+              },
+              "trainer_rpc": {
+                "wall_seconds": 3.565412201000015,
+                "process_cpu_seconds": 0.014916155000008757
+              },
+              "install": {
+                "wall_seconds": 0.009741567999981271,
+                "process_cpu_seconds": 0.009742614000003869
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3115,
+              "log_write_bytes": 3115,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0021072039999694425,
+                  "process_cpu_seconds": 0.0004856000000046379
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0770511559999818,
+                  "process_cpu_seconds": 0.07712063700000726
+                },
+                "replay": {
+                  "wall_seconds": 1.3793011679999836,
+                  "process_cpu_seconds": 1.3800643539999982
+                },
+                "backward_step": {
+                  "wall_seconds": 1.9716409390000535,
+                  "process_cpu_seconds": 1.972517733999993
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08416285099997367,
+                  "process_cpu_seconds": 0.060629910999992376
+                }
+              },
+              "cpu": 3.490882525999993,
+              "peak_bytes": 6774238208,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4064,
+              "response_bytes": 4397202,
+              "rpc_seconds": 3.565154967000012
+            },
+            "serving_peak_bytes": 3223457280,
+            "server_peak_bytes": 3223457280
+          }
+        ]
+      }
+    },
+    {
+      "shape": "64",
+      "mode": "audit",
+      "repeat": -1,
+      "arms": {
+        "online": [
+          {
+            "seconds": 12.970697586999961,
+            "cpu": 12.973428852000012,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.470008952000001,
+                "process_cpu_seconds": 5.471216812999984
+              },
+              "backward_step": {
+                "wall_seconds": 7.50045048100003,
+                "process_cpu_seconds": 7.5019829290000075
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 17243863552,
+            "server_peak_bytes": 17293996544,
+            "audit": {
+              "input": "c8fa7a77a33af48cf5c7803c346295cbddf6a11e73315d38d1eb3c05747faea1",
+              "response": "045828b3c6cb8746b2025a8a7cc6302ee348506d1b0ce56a36864b0249f15843",
+              "logits": "a7237f5a07bdfa8b9b5a6e0868ad93de54f95bb1fe32990ad4b709a193cd0032",
+              "gradients": "708e5425f75af5099b47c53ce04682324a0de1dd47f2514ee39f57a1fc638b31",
+              "state": "01eb7ebedbb03ee71ad95e1460b3777b49a5a7e92ca84ebbfbbfaffd0232e3e1",
+              "installed": "e987e06d8597880c2c8ac646ce7d39e9ae569c041c855f723c8e6323322d09d5"
+            }
+          },
+          {
+            "seconds": 12.86553598599994,
+            "cpu": 12.868488053999982,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.378711954000096,
+                "process_cpu_seconds": 5.380102721000014
+              },
+              "backward_step": {
+                "wall_seconds": 7.486603659000025,
+                "process_cpu_seconds": 7.488173782999979
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14095618048,
+            "server_peak_bytes": 14148274176,
+            "audit": {
+              "input": "95832a9fd9ca77111e85a7733b874cbbcff48fcb43d26d1371d9ca0081906384",
+              "response": "0642360775a2a67f138c0662e2dc1a81d1eca431b2005d2091afe9449be67773",
+              "logits": "b7468b6138c0b791ddd5231e2d6cf31a84aa06d551e9a058f7ed01371e59a4f2",
+              "gradients": "f4a3995e9abb8991d8149f38b85173e87bec39daff9c25787634cc5545ab8add",
+              "state": "ea5796169662cbecfedbaeafeea7222e04d59061826679376264599276f1a9bb",
+              "installed": "0f7989bb97c6281430dbc1494d8552726840d27e21644abd2d8d83c5e97906ae"
+            }
+          },
+          {
+            "seconds": 12.862790841999981,
+            "cpu": 12.86559702400001,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.381691263000107,
+                "process_cpu_seconds": 5.383166853000006
+              },
+              "backward_step": {
+                "wall_seconds": 7.4808650049999414,
+                "process_cpu_seconds": 7.482205281000006
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14356908544,
+            "server_peak_bytes": 14409048576,
+            "audit": {
+              "input": "1b1e0b9b9a437c58dfba3e1b2ea7b2ca251b4e631d9dea40e85e2d98f6484359",
+              "response": "fe99c523a7cc7a333f0ed2dc2420ab2f8217ce5647e3ec8456c852af52f70dc6",
+              "logits": "ee9852c83e04313ccc81cdacbd5396338cf6cc741efff847d363baeb31164f81",
+              "gradients": "507ccdafc698ad535ca4e9d9e30574c3ab2119850f21e9acbddc11aeac27bda5",
+              "state": "70f90da8e5f3b2467f9fbd908fd9e405fee8ccd2bbc8f4600e6fb3a99eb8f288",
+              "installed": "5a7bcf16e98b4d04f9357aa1f0a2887b9551c0b52ea8735629526ffe2d9271ea"
+            }
+          },
+          {
+            "seconds": 12.931678014,
+            "cpu": 12.934436745,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.442754423999986,
+                "process_cpu_seconds": 5.443390152000006
+              },
+              "backward_step": {
+                "wall_seconds": 7.488685906000001,
+                "process_cpu_seconds": 7.490818423000007
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 13622745088,
+            "server_peak_bytes": 13676318720,
+            "audit": {
+              "input": "c7be7a9c712cf7890d3b1c6e85b9bc7db13c5b89366b73ea3f84093522cd3fcd",
+              "response": "48e9213465a13e7e92cd98c17219d63bececae6acf8ea3e78fb5a8afed5008d0",
+              "logits": "3cab9436b7cf47eede5db091c002aea67fd6a727f6406b94cd59db9f7f25f28d",
+              "gradients": "fd3f7bb8b46ec829107917c041b668fb2c96188fcde49ce56c3c59093b5875fb",
+              "state": "5c6907e6c9407bf464265d7f812cbb79b0988c1cde287159e6190a6c5bd6ada4",
+              "installed": "af1d85e63a6bc3f4eb3a5383d95499071a1353874e23f1ca93cebcd56911b8b0"
+            }
+          },
+          {
+            "seconds": 12.822051309000017,
+            "cpu": 12.82434140700002,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.349447414999986,
+                "process_cpu_seconds": 5.350088038999985
+              },
+              "backward_step": {
+                "wall_seconds": 7.472351249999974,
+                "process_cpu_seconds": 7.474009797999997
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12582170112,
+            "server_peak_bytes": 12637951488,
+            "audit": {
+              "input": "7845a70c1210ecabc4183413401d3acdad089c50ca657942de8e6ad4c7748bcf",
+              "response": "032970216472aa349ba8f17269f5a4b85afb726052e45785701086363525e753",
+              "logits": "eb48c209cef8a69a8b7edbbbd9c836e0978e9bb0eb797b45f9d255767a28cfbf",
+              "gradients": "24779c692f05a96528cb950629833ac26c5b627122cb99212fd8e7d2c68a0375",
+              "state": "8aa239d92ced59e594fb55d5a7cc079582ac0672c3018362d814c999422dbdae",
+              "installed": "e1d3e58d1afff48e61dfb5a2e37a898595027f08dc9071c4778b9ea229118717"
+            }
+          },
+          {
+            "seconds": 12.837881221999965,
+            "cpu": 12.840379533000004,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.346418052999979,
+                "process_cpu_seconds": 5.34696188800001
+              },
+              "backward_step": {
+                "wall_seconds": 7.491228215999968,
+                "process_cpu_seconds": 7.493191895000024
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12828813824,
+            "server_peak_bytes": 12884193792,
+            "audit": {
+              "input": "a6660c6072fa5590ac68e3d70c2ebc8d4e0e762670652d9c5a6668b88d31d8b8",
+              "response": "c8832279245be491e5906aca2a3108f146b3ce2fb121ad28da51ecc452e3bfd6",
+              "logits": "f04d06320a3bf0c438cf068838cbc02181fe4b1a07b5ce2a3d96a990eecb205c",
+              "gradients": "f708255b27a0847fac37265edcb883f62d48eebfb188cc53717ca272330acdfb",
+              "state": "0fbf5989d0ce43993fad85d6b902da721d3f68c843698733e0849fd837a699fb",
+              "installed": "b6266c6e3d7cb10c51393f6d9e115646304095f932b1ebcf844be036337062ce"
+            }
+          }
+        ],
+        "offline": [
+          {
+            "seconds": 19.536916838000025,
+            "cpu": 5.125310187999986,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.01467258699995,
+                "process_cpu_seconds": 5.015064679999995
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.445417285999952,
+                "process_cpu_seconds": 0.017954355000000533
+              },
+              "install": {
+                "wall_seconds": 0.01021596500004307,
+                "process_cpu_seconds": 0.010217103000002226
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4216,
+              "log_write_bytes": 4216,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.005210013999999319,
+                  "process_cpu_seconds": 0.0005282200000067405
+                },
+                "retokenize": {
+                  "wall_seconds": 0.09085161799998787,
+                  "process_cpu_seconds": 0.0905404229999931
+                },
+                "replay": {
+                  "wall_seconds": 5.915058529000021,
+                  "process_cpu_seconds": 5.916225832000009
+                },
+                "backward_step": {
+                  "wall_seconds": 8.10532942000009,
+                  "process_cpu_seconds": 8.109030356000005
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07843758799992884,
+                  "process_cpu_seconds": 0.0631641610000031
+                }
+              },
+              "cpu": 14.179559302000015,
+              "peak_bytes": 17302710272,
+              "audit": {
+                "input": "c8fa7a77a33af48cf5c7803c346295cbddf6a11e73315d38d1eb3c05747faea1",
+                "response": "045828b3c6cb8746b2025a8a7cc6302ee348506d1b0ce56a36864b0249f15843",
+                "logits": "a7237f5a07bdfa8b9b5a6e0868ad93de54f95bb1fe32990ad4b709a193cd0032",
+                "gradients": "708e5425f75af5099b47c53ce04682324a0de1dd47f2514ee39f57a1fc638b31",
+                "state": "01eb7ebedbb03ee71ad95e1460b3777b49a5a7e92ca84ebbfbbfaffd0232e3e1"
+              }
+            },
+            "transfer": {
+              "request_bytes": 5152,
+              "response_bytes": 4397650,
+              "rpc_seconds": 14.444972920000055
+            },
+            "serving_peak_bytes": 3269076480,
+            "server_peak_bytes": 3269076480,
+            "audit": {
+              "input": "c8fa7a77a33af48cf5c7803c346295cbddf6a11e73315d38d1eb3c05747faea1",
+              "response": "045828b3c6cb8746b2025a8a7cc6302ee348506d1b0ce56a36864b0249f15843",
+              "logits": "a7237f5a07bdfa8b9b5a6e0868ad93de54f95bb1fe32990ad4b709a193cd0032",
+              "gradients": "708e5425f75af5099b47c53ce04682324a0de1dd47f2514ee39f57a1fc638b31",
+              "state": "01eb7ebedbb03ee71ad95e1460b3777b49a5a7e92ca84ebbfbbfaffd0232e3e1",
+              "installed": "e987e06d8597880c2c8ac646ce7d39e9ae569c041c855f723c8e6323322d09d5"
+            }
+          },
+          {
+            "seconds": 19.284148818999938,
+            "cpu": 5.1252472880000255,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.014099870000109,
+                "process_cpu_seconds": 5.015036890000005
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.193064949000018,
+                "process_cpu_seconds": 0.017530665999998973
+              },
+              "install": {
+                "wall_seconds": 0.010171625999987555,
+                "process_cpu_seconds": 0.010172632999996267
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3819,
+              "log_write_bytes": 3819,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002513819999990119,
+                  "process_cpu_seconds": 0.00044323000000190405
+                },
+                "retokenize": {
+                  "wall_seconds": 0.09644930999991175,
+                  "process_cpu_seconds": 0.09653174400000353
+                },
+                "replay": {
+                  "wall_seconds": 5.649012672000026,
+                  "process_cpu_seconds": 5.651238847999991
+                },
+                "backward_step": {
+                  "wall_seconds": 8.092566870000041,
+                  "process_cpu_seconds": 8.096380791000001
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0947488130000238,
+                  "process_cpu_seconds": 0.06494212199999083
+                }
+              },
+              "cpu": 13.909605005000003,
+              "peak_bytes": 14156987904,
+              "audit": {
+                "input": "95832a9fd9ca77111e85a7733b874cbbcff48fcb43d26d1371d9ca0081906384",
+                "response": "0642360775a2a67f138c0662e2dc1a81d1eca431b2005d2091afe9449be67773",
+                "logits": "b7468b6138c0b791ddd5231e2d6cf31a84aa06d551e9a058f7ed01371e59a4f2",
+                "gradients": "f4a3995e9abb8991d8149f38b85173e87bec39daff9c25787634cc5545ab8add",
+                "state": "ea5796169662cbecfedbaeafeea7222e04d59061826679376264599276f1a9bb"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4704,
+              "response_bytes": 4397650,
+              "rpc_seconds": 14.192615201999956
+            },
+            "serving_peak_bytes": 3262193152,
+            "server_peak_bytes": 3262193152,
+            "audit": {
+              "input": "95832a9fd9ca77111e85a7733b874cbbcff48fcb43d26d1371d9ca0081906384",
+              "response": "0642360775a2a67f138c0662e2dc1a81d1eca431b2005d2091afe9449be67773",
+              "logits": "b7468b6138c0b791ddd5231e2d6cf31a84aa06d551e9a058f7ed01371e59a4f2",
+              "gradients": "f4a3995e9abb8991d8149f38b85173e87bec39daff9c25787634cc5545ab8add",
+              "state": "ea5796169662cbecfedbaeafeea7222e04d59061826679376264599276f1a9bb",
+              "installed": "0f7989bb97c6281430dbc1494d8552726840d27e21644abd2d8d83c5e97906ae"
+            }
+          },
+          {
+            "seconds": 19.40849971,
+            "cpu": 5.1308470820000025,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.019543769000052,
+                "process_cpu_seconds": 5.020450283000002
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.312185555999918,
+                "process_cpu_seconds": 0.018001006999980973
+              },
+              "install": {
+                "wall_seconds": 0.010189494999963244,
+                "process_cpu_seconds": 0.010190594000022202
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3835,
+              "log_write_bytes": 3835,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0024242990000402642,
+                  "process_cpu_seconds": 0.0005261899999879915
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0905612530000326,
+                  "process_cpu_seconds": 0.090594512000024
+                },
+                "replay": {
+                  "wall_seconds": 5.775129265000032,
+                  "process_cpu_seconds": 5.777592921999997
+                },
+                "backward_step": {
+                  "wall_seconds": 8.129828681000049,
+                  "process_cpu_seconds": 8.133606603000004
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0827834349998966,
+                  "process_cpu_seconds": 0.06549983499999712
+                }
+              },
+              "cpu": 14.06789051200002,
+              "peak_bytes": 14409046016,
+              "audit": {
+                "input": "1b1e0b9b9a437c58dfba3e1b2ea7b2ca251b4e631d9dea40e85e2d98f6484359",
+                "response": "fe99c523a7cc7a333f0ed2dc2420ab2f8217ce5647e3ec8456c852af52f70dc6",
+                "logits": "ee9852c83e04313ccc81cdacbd5396338cf6cc741efff847d363baeb31164f81",
+                "gradients": "507ccdafc698ad535ca4e9d9e30574c3ab2119850f21e9acbddc11aeac27bda5",
+                "state": "70f90da8e5f3b2467f9fbd908fd9e405fee8ccd2bbc8f4600e6fb3a99eb8f288"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4768,
+              "response_bytes": 4397650,
+              "rpc_seconds": 14.31177668099997
+            },
+            "serving_peak_bytes": 3262709760,
+            "server_peak_bytes": 3262709760,
+            "audit": {
+              "input": "1b1e0b9b9a437c58dfba3e1b2ea7b2ca251b4e631d9dea40e85e2d98f6484359",
+              "response": "fe99c523a7cc7a333f0ed2dc2420ab2f8217ce5647e3ec8456c852af52f70dc6",
+              "logits": "ee9852c83e04313ccc81cdacbd5396338cf6cc741efff847d363baeb31164f81",
+              "gradients": "507ccdafc698ad535ca4e9d9e30574c3ab2119850f21e9acbddc11aeac27bda5",
+              "state": "70f90da8e5f3b2467f9fbd908fd9e405fee8ccd2bbc8f4600e6fb3a99eb8f288",
+              "installed": "5a7bcf16e98b4d04f9357aa1f0a2887b9551c0b52ea8735629526ffe2d9271ea"
+            }
+          },
+          {
+            "seconds": 19.326395214999934,
+            "cpu": 5.122249265999983,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.011200172000031,
+                "process_cpu_seconds": 5.012085638000002
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.238160633999996,
+                "process_cpu_seconds": 0.01747622600001364
+              },
+              "install": {
+                "wall_seconds": 0.010293995999973049,
+                "process_cpu_seconds": 0.010295222999985754
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3548,
+              "log_write_bytes": 3548,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.003691800000069634,
+                  "process_cpu_seconds": 0.00046650999999542364
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08272601300006954,
+                  "process_cpu_seconds": 0.08277757999999835
+                },
+                "replay": {
+                  "wall_seconds": 5.641543565999996,
+                  "process_cpu_seconds": 5.643286754999991
+                },
+                "backward_step": {
+                  "wall_seconds": 8.179810475999943,
+                  "process_cpu_seconds": 8.183292611000013
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08231160700006512,
+                  "process_cpu_seconds": 0.06478020299999798
+                }
+              },
+              "cpu": 13.974669898999991,
+              "peak_bytes": 13676316160,
+              "audit": {
+                "input": "c7be7a9c712cf7890d3b1c6e85b9bc7db13c5b89366b73ea3f84093522cd3fcd",
+                "response": "48e9213465a13e7e92cd98c17219d63bececae6acf8ea3e78fb5a8afed5008d0",
+                "logits": "3cab9436b7cf47eede5db091c002aea67fd6a727f6406b94cd59db9f7f25f28d",
+                "gradients": "fd3f7bb8b46ec829107917c041b668fb2c96188fcde49ce56c3c59093b5875fb",
+                "state": "5c6907e6c9407bf464265d7f812cbb79b0988c1cde287159e6190a6c5bd6ada4"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4448,
+              "response_bytes": 4397650,
+              "rpc_seconds": 14.237739806999912
+            },
+            "serving_peak_bytes": 3261275648,
+            "server_peak_bytes": 3261275648,
+            "audit": {
+              "input": "c7be7a9c712cf7890d3b1c6e85b9bc7db13c5b89366b73ea3f84093522cd3fcd",
+              "response": "48e9213465a13e7e92cd98c17219d63bececae6acf8ea3e78fb5a8afed5008d0",
+              "logits": "3cab9436b7cf47eede5db091c002aea67fd6a727f6406b94cd59db9f7f25f28d",
+              "gradients": "fd3f7bb8b46ec829107917c041b668fb2c96188fcde49ce56c3c59093b5875fb",
+              "state": "5c6907e6c9407bf464265d7f812cbb79b0988c1cde287159e6190a6c5bd6ada4",
+              "installed": "af1d85e63a6bc3f4eb3a5383d95499071a1353874e23f1ca93cebcd56911b8b0"
+            }
+          },
+          {
+            "seconds": 19.366689461999954,
+            "cpu": 5.1263123489999884,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.014883012999917,
+                "process_cpu_seconds": 5.015779780000003
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.274912903000086,
+                "process_cpu_seconds": 0.018098276000017677
+              },
+              "install": {
+                "wall_seconds": 0.01016694399993412,
+                "process_cpu_seconds": 0.010168073000016875
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3353,
+              "log_write_bytes": 3353,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.007354908000024807,
+                  "process_cpu_seconds": 0.00062786099999812
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08522238400007609,
+                  "process_cpu_seconds": 0.08526436100001433
+                },
+                "replay": {
+                  "wall_seconds": 5.639761349000082,
+                  "process_cpu_seconds": 5.642035794000009
+                },
+                "backward_step": {
+                  "wall_seconds": 8.200770796000029,
+                  "process_cpu_seconds": 8.203254287999982
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08113525999999638,
+                  "process_cpu_seconds": 0.06448076300000594
+                }
+              },
+              "cpu": 13.995737486999985,
+              "peak_bytes": 12637948928,
+              "audit": {
+                "input": "7845a70c1210ecabc4183413401d3acdad089c50ca657942de8e6ad4c7748bcf",
+                "response": "032970216472aa349ba8f17269f5a4b85afb726052e45785701086363525e753",
+                "logits": "eb48c209cef8a69a8b7edbbbd9c836e0978e9bb0eb797b45f9d255767a28cfbf",
+                "gradients": "24779c692f05a96528cb950629833ac26c5b627122cb99212fd8e7d2c68a0375",
+                "state": "8aa239d92ced59e594fb55d5a7cc079582ac0672c3018362d814c999422dbdae"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397650,
+              "rpc_seconds": 14.274518406000084
+            },
+            "serving_peak_bytes": 3259067392,
+            "server_peak_bytes": 3259067392,
+            "audit": {
+              "input": "7845a70c1210ecabc4183413401d3acdad089c50ca657942de8e6ad4c7748bcf",
+              "response": "032970216472aa349ba8f17269f5a4b85afb726052e45785701086363525e753",
+              "logits": "eb48c209cef8a69a8b7edbbbd9c836e0978e9bb0eb797b45f9d255767a28cfbf",
+              "gradients": "24779c692f05a96528cb950629833ac26c5b627122cb99212fd8e7d2c68a0375",
+              "state": "8aa239d92ced59e594fb55d5a7cc079582ac0672c3018362d814c999422dbdae",
+              "installed": "e1d3e58d1afff48e61dfb5a2e37a898595027f08dc9071c4778b9ea229118717"
+            }
+          },
+          {
+            "seconds": 19.223962403999963,
+            "cpu": 5.130730930999988,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.018838436999999,
+                "process_cpu_seconds": 5.01972955100004
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.12791739699992,
+                "process_cpu_seconds": 0.018073905999983708
+              },
+              "install": {
+                "wall_seconds": 0.010128763000011531,
+                "process_cpu_seconds": 0.010129724000023543
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3347,
+              "log_write_bytes": 3347,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.004652565000014874,
+                  "process_cpu_seconds": 0.0004944410000007338
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08835600700001578,
+                  "process_cpu_seconds": 0.08841018100000042
+                },
+                "replay": {
+                  "wall_seconds": 5.607192190999967,
+                  "process_cpu_seconds": 5.6098850840000125
+                },
+                "backward_step": {
+                  "wall_seconds": 8.084794999999986,
+                  "process_cpu_seconds": 8.088280007000009
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0835481090000485,
+                  "process_cpu_seconds": 0.06503745300000219
+                }
+              },
+              "cpu": 13.85217550599998,
+              "peak_bytes": 12884191232,
+              "audit": {
+                "input": "a6660c6072fa5590ac68e3d70c2ebc8d4e0e762670652d9c5a6668b88d31d8b8",
+                "response": "c8832279245be491e5906aca2a3108f146b3ce2fb121ad28da51ecc452e3bfd6",
+                "logits": "f04d06320a3bf0c438cf068838cbc02181fe4b1a07b5ce2a3d96a990eecb205c",
+                "gradients": "f708255b27a0847fac37265edcb883f62d48eebfb188cc53717ca272330acdfb",
+                "state": "0fbf5989d0ce43993fad85d6b902da721d3f68c843698733e0849fd837a699fb"
+              }
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397650,
+              "rpc_seconds": 14.127494640999998
+            },
+            "serving_peak_bytes": 3259468800,
+            "server_peak_bytes": 3259468800,
+            "audit": {
+              "input": "a6660c6072fa5590ac68e3d70c2ebc8d4e0e762670652d9c5a6668b88d31d8b8",
+              "response": "c8832279245be491e5906aca2a3108f146b3ce2fb121ad28da51ecc452e3bfd6",
+              "logits": "f04d06320a3bf0c438cf068838cbc02181fe4b1a07b5ce2a3d96a990eecb205c",
+              "gradients": "f708255b27a0847fac37265edcb883f62d48eebfb188cc53717ca272330acdfb",
+              "state": "0fbf5989d0ce43993fad85d6b902da721d3f68c843698733e0849fd837a699fb",
+              "installed": "b6266c6e3d7cb10c51393f6d9e115646304095f932b1ebcf844be036337062ce"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "shape": "64",
+      "mode": "timing",
+      "repeat": 0,
+      "arms": {
+        "offline": [
+          {
+            "seconds": 19.15329598300002,
+            "cpu": 5.038341666000008,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.009610672999997,
+                "process_cpu_seconds": 5.010626117000015
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.13323304100004,
+                "process_cpu_seconds": 0.017271096000001762
+              },
+              "install": {
+                "wall_seconds": 0.010126924000019244,
+                "process_cpu_seconds": 0.010127783000029922
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4216,
+              "log_write_bytes": 4216,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0043857310000703364,
+                  "process_cpu_seconds": 0.0005518600000016249
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08886970499997915,
+                  "process_cpu_seconds": 0.08892329200000404
+                },
+                "replay": {
+                  "wall_seconds": 5.763050559000021,
+                  "process_cpu_seconds": 5.765148049000004
+                },
+                "backward_step": {
+                  "wall_seconds": 8.089268975999971,
+                  "process_cpu_seconds": 8.092943919000021
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07906363999995847,
+                  "process_cpu_seconds": 0.06216073199999528
+                }
+              },
+              "cpu": 14.009792802000021,
+              "peak_bytes": 17292742656,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 5152,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.132911556000067
+            },
+            "serving_peak_bytes": 3269076480,
+            "server_peak_bytes": 3269076480
+          },
+          {
+            "seconds": 19.573921231999975,
+            "cpu": 5.029467856999986,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.000777872999947,
+                "process_cpu_seconds": 5.0016749849999655
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.56260298999996,
+                "process_cpu_seconds": 0.01725760800002263
+              },
+              "install": {
+                "wall_seconds": 0.010187684000015906,
+                "process_cpu_seconds": 0.010188703999972404
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3819,
+              "log_write_bytes": 3819,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.004423531000043113,
+                  "process_cpu_seconds": 0.00038171999997871353
+                },
+                "retokenize": {
+                  "wall_seconds": 0.07559998600004292,
+                  "process_cpu_seconds": 0.07564366700000846
+                },
+                "replay": {
+                  "wall_seconds": 6.09092095699998,
+                  "process_cpu_seconds": 6.0898790020000035
+                },
+                "backward_step": {
+                  "wall_seconds": 8.1870132439999,
+                  "process_cpu_seconds": 8.186673662999993
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08496132599998418,
+                  "process_cpu_seconds": 0.06701272300000483
+                }
+              },
+              "cpu": 14.419653384999975,
+              "peak_bytes": 14148271616,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4704,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.562318946999994
+            },
+            "serving_peak_bytes": 3262193152,
+            "server_peak_bytes": 3262193152
+          },
+          {
+            "seconds": 19.454113791000054,
+            "cpu": 5.047038622000002,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.018254113000012,
+                "process_cpu_seconds": 5.019287711000004
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.42525777800006,
+                "process_cpu_seconds": 0.0171549670000104
+              },
+              "install": {
+                "wall_seconds": 0.010263835000046129,
+                "process_cpu_seconds": 0.010265024000034373
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3835,
+              "log_write_bytes": 3835,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.004130885999984457,
+                  "process_cpu_seconds": 0.000477749999987509
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08945275700000366,
+                  "process_cpu_seconds": 0.08948797200000058
+                },
+                "replay": {
+                  "wall_seconds": 5.859933827999953,
+                  "process_cpu_seconds": 5.860929432000006
+                },
+                "backward_step": {
+                  "wall_seconds": 8.27659611799993,
+                  "process_cpu_seconds": 8.278820318000015
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07772423899996284,
+                  "process_cpu_seconds": 0.062066901000008556
+                }
+              },
+              "cpu": 14.291851992999995,
+              "peak_bytes": 14409046016,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4768,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.424981113999934
+            },
+            "serving_peak_bytes": 3262709760,
+            "server_peak_bytes": 3262709760
+          },
+          {
+            "seconds": 19.177360241999963,
+            "cpu": 5.0379789000000414,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.009578582999893,
+                "process_cpu_seconds": 5.0105058500000155
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.157154289000005,
+                "process_cpu_seconds": 0.016851235999979508
+              },
+              "install": {
+                "wall_seconds": 0.010219093999921824,
+                "process_cpu_seconds": 0.010220214000014494
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3548,
+              "log_write_bytes": 3548,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0026265580000881528,
+                  "process_cpu_seconds": 0.000467169999978978
+                },
+                "retokenize": {
+                  "wall_seconds": 0.09437022899999192,
+                  "process_cpu_seconds": 0.09427574399998662
+                },
+                "replay": {
+                  "wall_seconds": 5.751882257000034,
+                  "process_cpu_seconds": 5.754662044000014
+                },
+                "backward_step": {
+                  "wall_seconds": 8.115527369999995,
+                  "process_cpu_seconds": 8.118342629000011
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08020669699999416,
+                  "process_cpu_seconds": 0.06349851400000261
+                }
+              },
+              "cpu": 14.031315221000028,
+              "peak_bytes": 13676316160,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4448,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.156842023999957
+            },
+            "serving_peak_bytes": 3261275648,
+            "server_peak_bytes": 3261275648
+          },
+          {
+            "seconds": 19.11104676599996,
+            "cpu": 5.034843527000021,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.006600759999969,
+                "process_cpu_seconds": 5.007422726999948
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.093978188000051,
+                "process_cpu_seconds": 0.01695911699999897
+              },
+              "install": {
+                "wall_seconds": 0.0101497330000484,
+                "process_cpu_seconds": 0.010150862999978472
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3353,
+              "log_write_bytes": 3353,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002204996000045867,
+                  "process_cpu_seconds": 0.0005173999999783518
+                },
+                "retokenize": {
+                  "wall_seconds": 0.09104236999996829,
+                  "process_cpu_seconds": 0.09111293199998727
+                },
+                "replay": {
+                  "wall_seconds": 5.703473878999944,
+                  "process_cpu_seconds": 5.705982457000005
+                },
+                "backward_step": {
+                  "wall_seconds": 8.100523040000098,
+                  "process_cpu_seconds": 8.103910464000023
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08542702900001586,
+                  "process_cpu_seconds": 0.06809770400002435
+                }
+              },
+              "cpu": 13.96968968699997,
+              "peak_bytes": 12637948928,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.093705462999992
+            },
+            "serving_peak_bytes": 3259067392,
+            "server_peak_bytes": 3259067392
+          },
+          {
+            "seconds": 19.173232762999987,
+            "cpu": 5.038567638000018,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.010162691000005,
+                "process_cpu_seconds": 5.011183268999957
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.152351439999961,
+                "process_cpu_seconds": 0.016671915000017634
+              },
+              "install": {
+                "wall_seconds": 0.01039546699996663,
+                "process_cpu_seconds": 0.010396554000010383
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3347,
+              "log_write_bytes": 3347,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.00472449599999436,
+                  "process_cpu_seconds": 0.0005185300000221105
+                },
+                "retokenize": {
+                  "wall_seconds": 0.09503803200004768,
+                  "process_cpu_seconds": 0.09507883399999173
+                },
+                "replay": {
+                  "wall_seconds": 5.595553999000003,
+                  "process_cpu_seconds": 5.5965171080000005
+                },
+                "backward_step": {
+                  "wall_seconds": 8.228316525999958,
+                  "process_cpu_seconds": 8.228128906999984
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08712477999995372,
+                  "process_cpu_seconds": 0.06730610400001069
+                }
+              },
+              "cpu": 13.987616862999971,
+              "peak_bytes": 12884191232,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.152073266000002
+            },
+            "serving_peak_bytes": 3259468800,
+            "server_peak_bytes": 3259468800
+          }
+        ],
+        "online": [
+          {
+            "seconds": 12.93380269399995,
+            "cpu": 12.937548516999982,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.442448159000037,
+                "process_cpu_seconds": 5.44358543300001
+              },
+              "backward_step": {
+                "wall_seconds": 7.4911462420000134,
+                "process_cpu_seconds": 7.493761613999993
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 17243562496,
+            "server_peak_bytes": 17292745216
+          },
+          {
+            "seconds": 12.843405736000022,
+            "cpu": 12.846858254999972,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.3447284390000505,
+                "process_cpu_seconds": 5.3459621279999965
+              },
+              "backward_step": {
+                "wall_seconds": 7.498455963000083,
+                "process_cpu_seconds": 7.500684997000008
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14095618048,
+            "server_peak_bytes": 14148274176
+          },
+          {
+            "seconds": 12.832602748999989,
+            "cpu": 12.835327211000049,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.34427099100003,
+                "process_cpu_seconds": 5.345271678000017
+              },
+              "backward_step": {
+                "wall_seconds": 7.488111293999964,
+                "process_cpu_seconds": 7.489843662999988
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14356908544,
+            "server_peak_bytes": 14409048576
+          },
+          {
+            "seconds": 12.972129627999948,
+            "cpu": 12.976474902999996,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.458519834000072,
+                "process_cpu_seconds": 5.460601887999985
+              },
+              "backward_step": {
+                "wall_seconds": 7.513366011000016,
+                "process_cpu_seconds": 7.515638923999973
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 13622745088,
+            "server_peak_bytes": 13676318720
+          },
+          {
+            "seconds": 12.878327652000053,
+            "cpu": 12.880995437999957,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.389868952000029,
+                "process_cpu_seconds": 5.390965434000009
+              },
+              "backward_step": {
+                "wall_seconds": 7.488219225999956,
+                "process_cpu_seconds": 7.489800263999996
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12582170112,
+            "server_peak_bytes": 12637951488
+          },
+          {
+            "seconds": 12.857665077999968,
+            "cpu": 12.860787260999984,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.35001498500003,
+                "process_cpu_seconds": 5.351017170999967
+              },
+              "backward_step": {
+                "wall_seconds": 7.507423069999959,
+                "process_cpu_seconds": 7.50955184999998
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12828813824,
+            "server_peak_bytes": 12884193792
+          }
+        ]
+      }
+    },
+    {
+      "shape": "64",
+      "mode": "timing",
+      "repeat": 1,
+      "arms": {
+        "online": [
+          {
+            "seconds": 12.839524862999951,
+            "cpu": 12.842944873999954,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.345985725999981,
+                "process_cpu_seconds": 5.347697849000042
+              },
+              "backward_step": {
+                "wall_seconds": 7.493319983999982,
+                "process_cpu_seconds": 7.495036064999965
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 17243562496,
+            "server_peak_bytes": 17292745216
+          },
+          {
+            "seconds": 12.942728658000078,
+            "cpu": 12.94632260200001,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.447848047999969,
+                "process_cpu_seconds": 5.449851845000012
+              },
+              "backward_step": {
+                "wall_seconds": 7.494644276000031,
+                "process_cpu_seconds": 7.496242706999965
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14095618048,
+            "server_peak_bytes": 14148274176
+          },
+          {
+            "seconds": 12.852626106999992,
+            "cpu": 12.85564124199999,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.35695968899995,
+                "process_cpu_seconds": 5.3584826439999915
+              },
+              "backward_step": {
+                "wall_seconds": 7.495424194999941,
+                "process_cpu_seconds": 7.496924798000009
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14356908544,
+            "server_peak_bytes": 14409048576
+          },
+          {
+            "seconds": 12.836014319000014,
+            "cpu": 12.839779205000013,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.352527519999967,
+                "process_cpu_seconds": 5.354484582999987
+              },
+              "backward_step": {
+                "wall_seconds": 7.483240764000016,
+                "process_cpu_seconds": 7.485058171999981
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 13622745088,
+            "server_peak_bytes": 13676318720
+          },
+          {
+            "seconds": 12.925898849000077,
+            "cpu": 12.929155575999971,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.449186984999983,
+                "process_cpu_seconds": 5.451051076999988
+              },
+              "backward_step": {
+                "wall_seconds": 7.476470139999947,
+                "process_cpu_seconds": 7.477871869000012
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12582170112,
+            "server_peak_bytes": 12637951488
+          },
+          {
+            "seconds": 12.835400669000023,
+            "cpu": 12.838502445000017,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.349616705000017,
+                "process_cpu_seconds": 5.35125935100001
+              },
+              "backward_step": {
+                "wall_seconds": 7.48552648000009,
+                "process_cpu_seconds": 7.4869952239999975
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12828813824,
+            "server_peak_bytes": 12884193792
+          }
+        ],
+        "offline": [
+          {
+            "seconds": 19.02548540300006,
+            "cpu": 5.051448791999974,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.021633361999989,
+                "process_cpu_seconds": 5.022951363000004
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.993104538000011,
+                "process_cpu_seconds": 0.017757094999979017
+              },
+              "install": {
+                "wall_seconds": 0.01033610599995427,
+                "process_cpu_seconds": 0.010337063999998009
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4216,
+              "log_write_bytes": 4216,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.005686160999971435,
+                  "process_cpu_seconds": 0.0005916009999964444
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0805405769999652,
+                  "process_cpu_seconds": 0.08059939899999335
+                },
+                "replay": {
+                  "wall_seconds": 5.632426868000039,
+                  "process_cpu_seconds": 5.634971591999999
+                },
+                "backward_step": {
+                  "wall_seconds": 7.968514496000012,
+                  "process_cpu_seconds": 7.9724165860000085
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07945078099999137,
+                  "process_cpu_seconds": 0.062493323000012424
+                }
+              },
+              "cpu": 13.751139610999985,
+              "peak_bytes": 17301458944,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 5152,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.992803843999923
+            },
+            "serving_peak_bytes": 3269076480,
+            "server_peak_bytes": 3269076480
+          },
+          {
+            "seconds": 18.9571579630001,
+            "cpu": 5.041263540999978,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.011645047000002,
+                "process_cpu_seconds": 5.012577669999985
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.934936745999948,
+                "process_cpu_seconds": 0.018116646999999375
+              },
+              "install": {
+                "wall_seconds": 0.010252144999981283,
+                "process_cpu_seconds": 0.010253524000006564
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3819,
+              "log_write_bytes": 3819,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.004902726999944207,
+                  "process_cpu_seconds": 0.00047942000003331486
+                },
+                "retokenize": {
+                  "wall_seconds": 0.09264482700007193,
+                  "process_cpu_seconds": 0.09270120299999007
+                },
+                "replay": {
+                  "wall_seconds": 5.590283191000026,
+                  "process_cpu_seconds": 5.593007036000017
+                },
+                "backward_step": {
+                  "wall_seconds": 8.047056868000027,
+                  "process_cpu_seconds": 8.049555935
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08215188600001966,
+                  "process_cpu_seconds": 0.06440072300000566
+                }
+              },
+              "cpu": 13.800214747000041,
+              "peak_bytes": 14148271616,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4704,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.934663963000048
+            },
+            "serving_peak_bytes": 3262193152,
+            "server_peak_bytes": 3262193152
+          },
+          {
+            "seconds": 18.88572591400009,
+            "cpu": 5.044512031000011,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.015843907999965,
+                "process_cpu_seconds": 5.0166167419999965
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.859242535000021,
+                "process_cpu_seconds": 0.017261784999959673
+              },
+              "install": {
+                "wall_seconds": 0.010276034999833428,
+                "process_cpu_seconds": 0.010277194000025247
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3835,
+              "log_write_bytes": 3835,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002965428000038628,
+                  "process_cpu_seconds": 0.0004993899999590212
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08603570900004343,
+                  "process_cpu_seconds": 0.08610838099997409
+                },
+                "replay": {
+                  "wall_seconds": 5.567159822999997,
+                  "process_cpu_seconds": 5.56957203799999
+                },
+                "backward_step": {
+                  "wall_seconds": 7.974421772999904,
+                  "process_cpu_seconds": 7.977891108999984
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08227722000015092,
+                  "process_cpu_seconds": 0.06508363199998257
+                }
+              },
+              "cpu": 13.699222399999996,
+              "peak_bytes": 14409046016,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4768,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.858923500999936
+            },
+            "serving_peak_bytes": 3262709760,
+            "server_peak_bytes": 3262709760
+          },
+          {
+            "seconds": 18.90484417599987,
+            "cpu": 5.037220117999993,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.008584113000097,
+                "process_cpu_seconds": 5.009471979000011
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.885569601000043,
+                "process_cpu_seconds": 0.017063676000020678
+              },
+              "install": {
+                "wall_seconds": 0.01032319799992365,
+                "process_cpu_seconds": 0.010323902999971324
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3548,
+              "log_write_bytes": 3548,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.005461847999868041,
+                  "process_cpu_seconds": 0.00047492099997725745
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08153946600009476,
+                  "process_cpu_seconds": 0.0816223999999579
+                },
+                "replay": {
+                  "wall_seconds": 5.583930289999898,
+                  "process_cpu_seconds": 5.58613292299998
+                },
+                "backward_step": {
+                  "wall_seconds": 7.972637759000008,
+                  "process_cpu_seconds": 7.9750731959999825
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.10730893899994953,
+                  "process_cpu_seconds": 0.0630330110000159
+                }
+              },
+              "cpu": 13.706404010999961,
+              "peak_bytes": 13676316160,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4448,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.885283805999961
+            },
+            "serving_peak_bytes": 3261275648,
+            "server_peak_bytes": 3261275648
+          },
+          {
+            "seconds": 18.978107252999962,
+            "cpu": 5.040300188999993,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.011614067999972,
+                "process_cpu_seconds": 5.012447339000005
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.955865324000115,
+                "process_cpu_seconds": 0.017231945999981235
+              },
+              "install": {
+                "wall_seconds": 0.010297384999830683,
+                "process_cpu_seconds": 0.010298574000046301
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3353,
+              "log_write_bytes": 3353,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0024416589999418647,
+                  "process_cpu_seconds": 0.0005004700000199591
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08113885199986726,
+                  "process_cpu_seconds": 0.08106938900004934
+                },
+                "replay": {
+                  "wall_seconds": 5.651033358999939,
+                  "process_cpu_seconds": 5.653257687000007
+                },
+                "backward_step": {
+                  "wall_seconds": 7.998279625999885,
+                  "process_cpu_seconds": 8.00070823599998
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.09405518300013682,
+                  "process_cpu_seconds": 0.06433659300000727
+                }
+              },
+              "cpu": 13.799940625000033,
+              "peak_bytes": 12637948928,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.955599221000057
+            },
+            "serving_peak_bytes": 3259067392,
+            "server_peak_bytes": 3259067392
+          },
+          {
+            "seconds": 18.86982026999999,
+            "cpu": 5.029410924000047,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.000850580999895,
+                "process_cpu_seconds": 5.001632605000054
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.858387668999967,
+                "process_cpu_seconds": 0.01720173500001465
+              },
+              "install": {
+                "wall_seconds": 0.01023609399999259,
+                "process_cpu_seconds": 0.010237184000004618
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3347,
+              "log_write_bytes": 3347,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0023754480000661715,
+                  "process_cpu_seconds": 0.0004301999999825057
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08466145099987443,
+                  "process_cpu_seconds": 0.08470571000003702
+                },
+                "replay": {
+                  "wall_seconds": 5.580238494000014,
+                  "process_cpu_seconds": 5.582459993000043
+                },
+                "backward_step": {
+                  "wall_seconds": 7.984765070999856,
+                  "process_cpu_seconds": 7.987573171000008
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0838709579998067,
+                  "process_cpu_seconds": 0.06576707400000714
+                }
+              },
+              "cpu": 13.721003187999997,
+              "peak_bytes": 12884191232,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.858105874999865
+            },
+            "serving_peak_bytes": 3259468800,
+            "server_peak_bytes": 3259468800
+          }
+        ]
+      }
+    },
+    {
+      "shape": "64",
+      "mode": "timing",
+      "repeat": 2,
+      "arms": {
+        "offline": [
+          {
+            "seconds": 18.889964362,
+            "cpu": 5.035109315,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.006277887000124,
+                "process_cpu_seconds": 5.0071399670000005
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.87305904499999,
+                "process_cpu_seconds": 0.017349814999988666
+              },
+              "install": {
+                "wall_seconds": 0.01030407500002184,
+                "process_cpu_seconds": 0.010305082999991555
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4216,
+              "log_write_bytes": 4216,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0036422190000848786,
+                  "process_cpu_seconds": 0.0006159700000125667
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08329675999993924,
+                  "process_cpu_seconds": 0.0832619800000316
+                },
+                "replay": {
+                  "wall_seconds": 5.532507940999949,
+                  "process_cpu_seconds": 5.534964116000026
+                },
+                "backward_step": {
+                  "wall_seconds": 7.995391098000027,
+                  "process_cpu_seconds": 7.998672215999989
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.1414608009999938,
+                  "process_cpu_seconds": 0.06410716199997069
+                }
+              },
+              "cpu": 13.681689523999978,
+              "peak_bytes": 17292742656,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 5152,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.87277898100001
+            },
+            "serving_peak_bytes": 3269076480,
+            "server_peak_bytes": 3269076480
+          },
+          {
+            "seconds": 19.02165834099992,
+            "cpu": 5.048239023000008,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.01948021599992,
+                "process_cpu_seconds": 5.020441162999987
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.991471991000026,
+                "process_cpu_seconds": 0.017097486000011486
+              },
+              "install": {
+                "wall_seconds": 0.010358659000075932,
+                "process_cpu_seconds": 0.010359694000044328
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3819,
+              "log_write_bytes": 3819,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0023044170000048325,
+                  "process_cpu_seconds": 0.0004383500000244567
+                },
+                "retokenize": {
+                  "wall_seconds": 0.09567641400008142,
+                  "process_cpu_seconds": 0.09571796400001631
+                },
+                "replay": {
+                  "wall_seconds": 5.669890109999869,
+                  "process_cpu_seconds": 5.672075373999974
+                },
+                "backward_step": {
+                  "wall_seconds": 8.016902261000041,
+                  "process_cpu_seconds": 8.019750832
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.09138353599996663,
+                  "process_cpu_seconds": 0.06612164300003087
+                }
+              },
+              "cpu": 13.854175193000003,
+              "peak_bytes": 14148271616,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4704,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.991197427000088
+            },
+            "serving_peak_bytes": 3262193152,
+            "server_peak_bytes": 3262193152
+          },
+          {
+            "seconds": 18.87265894699999,
+            "cpu": 5.0429049709999845,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.014329821000047,
+                "process_cpu_seconds": 5.015249691000008
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.847667942999806,
+                "process_cpu_seconds": 0.016963836000002175
+              },
+              "install": {
+                "wall_seconds": 0.010322458000018742,
+                "process_cpu_seconds": 0.01036090399998102
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3835,
+              "log_write_bytes": 3835,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002109614000119109,
+                  "process_cpu_seconds": 0.0004747199999997065
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0831162829999812,
+                  "process_cpu_seconds": 0.08316093999997065
+                },
+                "replay": {
+                  "wall_seconds": 5.522960068999964,
+                  "process_cpu_seconds": 5.52571651300002
+                },
+                "backward_step": {
+                  "wall_seconds": 8.029674547000013,
+                  "process_cpu_seconds": 8.031987017999995
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07767985100008445,
+                  "process_cpu_seconds": 0.061300981000044885
+                }
+              },
+              "cpu": 13.70271051200001,
+              "peak_bytes": 14409046016,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4768,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.847377378999909
+            },
+            "serving_peak_bytes": 3262709760,
+            "server_peak_bytes": 3262709760
+          },
+          {
+            "seconds": 19.287919156999806,
+            "cpu": 5.044409662000021,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.016298162000112,
+                "process_cpu_seconds": 5.0170042700000295
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.260956521000026,
+                "process_cpu_seconds": 0.01674689800000806
+              },
+              "install": {
+                "wall_seconds": 0.010299818000021332,
+                "process_cpu_seconds": 0.010300723999989714
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3548,
+              "log_write_bytes": 3548,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0037030700000286743,
+                  "process_cpu_seconds": 0.0005319100000065191
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08732643899998038,
+                  "process_cpu_seconds": 0.08736579200001415
+                },
+                "replay": {
+                  "wall_seconds": 6.0154428069999994,
+                  "process_cpu_seconds": 6.0174595380000255
+                },
+                "backward_step": {
+                  "wall_seconds": 7.948340240000107,
+                  "process_cpu_seconds": 7.951741847999983
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08067690099983338,
+                  "process_cpu_seconds": 0.0660964439999816
+                }
+              },
+              "cpu": 14.123266661999992,
+              "peak_bytes": 13676316160,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4448,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.260690156999999
+            },
+            "serving_peak_bytes": 3261275648,
+            "server_peak_bytes": 3261275648
+          },
+          {
+            "seconds": 18.95087126700014,
+            "cpu": 5.042393241000013,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.013816869000038,
+                "process_cpu_seconds": 5.014703210999983
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.926409742999795,
+                "process_cpu_seconds": 0.01705149600002187
+              },
+              "install": {
+                "wall_seconds": 0.010323980000066513,
+                "process_cpu_seconds": 0.010325104000003194
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3353,
+              "log_write_bytes": 3353,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0024239390002094297,
+                  "process_cpu_seconds": 0.0004972710000288316
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08420791699995789,
+                  "process_cpu_seconds": 0.08425955000001295
+                },
+                "replay": {
+                  "wall_seconds": 5.673758183000018,
+                  "process_cpu_seconds": 5.675038856000015
+                },
+                "backward_step": {
+                  "wall_seconds": 7.966171465000116,
+                  "process_cpu_seconds": 7.96989250300004
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0820369269999901,
+                  "process_cpu_seconds": 0.0665402630000358
+                }
+              },
+              "cpu": 13.79629931300002,
+              "peak_bytes": 12637948928,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.926147338999954
+            },
+            "serving_peak_bytes": 3259067392,
+            "server_peak_bytes": 3259067392
+          },
+          {
+            "seconds": 18.85164524600009,
+            "cpu": 5.043277219000004,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.014510850000079,
+                "process_cpu_seconds": 5.015484990999994
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.826359309000054,
+                "process_cpu_seconds": 0.017001074999996035
+              },
+              "install": {
+                "wall_seconds": 0.010427311999819722,
+                "process_cpu_seconds": 0.010421022999992147
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3347,
+              "log_write_bytes": 3347,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002409332999832259,
+                  "process_cpu_seconds": 0.000526239999999234
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08588727500000459,
+                  "process_cpu_seconds": 0.08592720999996573
+                },
+                "replay": {
+                  "wall_seconds": 5.563252226000031,
+                  "process_cpu_seconds": 5.565322757000047
+                },
+                "backward_step": {
+                  "wall_seconds": 7.9786221629999545,
+                  "process_cpu_seconds": 7.981805608999991
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0840677159999359,
+                  "process_cpu_seconds": 0.07003549800003839
+                }
+              },
+              "cpu": 13.703685253999993,
+              "peak_bytes": 12884191232,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.826088205000133
+            },
+            "serving_peak_bytes": 3259468800,
+            "server_peak_bytes": 3259468800
+          }
+        ],
+        "online": [
+          {
+            "seconds": 12.820112742999981,
+            "cpu": 12.822644766999986,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.343853109999827,
+                "process_cpu_seconds": 5.344888587000014
+              },
+              "backward_step": {
+                "wall_seconds": 7.476020999999946,
+                "process_cpu_seconds": 7.477524228999982
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 17243562496,
+            "server_peak_bytes": 17292745216
+          },
+          {
+            "seconds": 12.938539113999923,
+            "cpu": 12.942164350999974,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.449026035000088,
+                "process_cpu_seconds": 5.450980966999964
+              },
+              "backward_step": {
+                "wall_seconds": 7.489292195999951,
+                "process_cpu_seconds": 7.490971324000043
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14095618048,
+            "server_peak_bytes": 14148274176
+          },
+          {
+            "seconds": 12.879332702000056,
+            "cpu": 12.88294550799992,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.389168401000006,
+                "process_cpu_seconds": 5.3911824750000505
+              },
+              "backward_step": {
+                "wall_seconds": 7.489946657000019,
+                "process_cpu_seconds": 7.49155387299993
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14356908544,
+            "server_peak_bytes": 14409048576
+          },
+          {
+            "seconds": 12.84495532699998,
+            "cpu": 12.848410482999952,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.354662024999925,
+                "process_cpu_seconds": 5.356500251000057
+              },
+              "backward_step": {
+                "wall_seconds": 7.490054268999984,
+                "process_cpu_seconds": 7.49168105199999
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 13622745088,
+            "server_peak_bytes": 13676318720
+          },
+          {
+            "seconds": 12.836950074000015,
+            "cpu": 12.839969993000068,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.350447669000005,
+                "process_cpu_seconds": 5.3519765100000996
+              },
+              "backward_step": {
+                "wall_seconds": 7.48626066099996,
+                "process_cpu_seconds": 7.4877606329999935
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12582170112,
+            "server_peak_bytes": 12637951488
+          },
+          {
+            "seconds": 12.936578416999964,
+            "cpu": 12.939716527999963,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.448321962000136,
+                "process_cpu_seconds": 5.4503242349999255
+              },
+              "backward_step": {
+                "wall_seconds": 7.488014089999979,
+                "process_cpu_seconds": 7.489159442999949
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12828813824,
+            "server_peak_bytes": 12884193792
+          }
+        ]
+      }
+    },
+    {
+      "shape": "64",
+      "mode": "timing",
+      "repeat": 3,
+      "arms": {
+        "online": [
+          {
+            "seconds": 12.835832012000083,
+            "cpu": 12.838670821999926,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.348036156000035,
+                "process_cpu_seconds": 5.349411497999995
+              },
+              "backward_step": {
+                "wall_seconds": 7.487576192000006,
+                "process_cpu_seconds": 7.489047583000001
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 17243562496,
+            "server_peak_bytes": 17292745216
+          },
+          {
+            "seconds": 12.830678785999908,
+            "cpu": 12.833292182000037,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.346153696999863,
+                "process_cpu_seconds": 5.347442959999967
+              },
+              "backward_step": {
+                "wall_seconds": 7.484287975000143,
+                "process_cpu_seconds": 7.485621381999977
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14095618048,
+            "server_peak_bytes": 14148274176
+          },
+          {
+            "seconds": 12.93146781900009,
+            "cpu": 12.933937748999938,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.442465205999952,
+                "process_cpu_seconds": 5.443703403999962
+              },
+              "backward_step": {
+                "wall_seconds": 7.488755358999924,
+                "process_cpu_seconds": 7.489996535000046
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 14356908544,
+            "server_peak_bytes": 14409048576
+          },
+          {
+            "seconds": 12.826893979000033,
+            "cpu": 12.829609727000047,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.351500582999961,
+                "process_cpu_seconds": 5.352781619999973
+              },
+              "backward_step": {
+                "wall_seconds": 7.475170082999966,
+                "process_cpu_seconds": 7.4766140069999665
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 13622745088,
+            "server_peak_bytes": 13676318720
+          },
+          {
+            "seconds": 12.837387547999924,
+            "cpu": 12.841246491999982,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.354860519000113,
+                "process_cpu_seconds": 5.3568083610000485
+              },
+              "backward_step": {
+                "wall_seconds": 7.482270524999876,
+                "process_cpu_seconds": 7.484206999999969
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12582170112,
+            "server_peak_bytes": 12637951488
+          },
+          {
+            "seconds": 12.937465075000091,
+            "cpu": 12.940610257000003,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.438125030000037,
+                "process_cpu_seconds": 5.439142330999971
+              },
+              "backward_step": {
+                "wall_seconds": 7.499077290000059,
+                "process_cpu_seconds": 7.501213495999991
+              }
+            },
+            "trainer": {},
+            "transfer": {},
+            "serving_peak_bytes": 12828813824,
+            "server_peak_bytes": 12884193792
+          }
+        ],
+        "offline": [
+          {
+            "seconds": 18.961256263999985,
+            "cpu": 5.048597751999978,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.019638198999928,
+                "process_cpu_seconds": 5.020593191999978
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.930890379000175,
+                "process_cpu_seconds": 0.017284976000041752
+              },
+              "install": {
+                "wall_seconds": 0.010396450999905937,
+                "process_cpu_seconds": 0.010397784000019783
+              }
+            },
+            "trainer": {
+              "version": 1,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 4216,
+              "log_write_bytes": 4216,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.003274752999914199,
+                  "process_cpu_seconds": 0.000573949999989054
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08924974899991867,
+                  "process_cpu_seconds": 0.08930215200001612
+                },
+                "replay": {
+                  "wall_seconds": 5.556739956999991,
+                  "process_cpu_seconds": 5.559333593000019
+                },
+                "backward_step": {
+                  "wall_seconds": 8.094790102999923,
+                  "process_cpu_seconds": 8.096630872999981
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.0768050049998692,
+                  "process_cpu_seconds": 0.06294690299995409
+                }
+              },
+              "cpu": 13.808854860999986,
+              "peak_bytes": 17292742656,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 5152,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.930596444999992
+            },
+            "serving_peak_bytes": 3269076480,
+            "server_peak_bytes": 3269076480
+          },
+          {
+            "seconds": 19.02710556099987,
+            "cpu": 5.044942161999984,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.015588715000149,
+                "process_cpu_seconds": 5.016472670999974
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.000583154000196,
+                "process_cpu_seconds": 0.017541255999958594
+              },
+              "install": {
+                "wall_seconds": 0.010549354999966454,
+                "process_cpu_seconds": 0.010550734000048578
+              }
+            },
+            "trainer": {
+              "version": 2,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3819,
+              "log_write_bytes": 3819,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.004064636000066457,
+                  "process_cpu_seconds": 0.0004956299999889779
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0855509279999751,
+                  "process_cpu_seconds": 0.0855948999999896
+                },
+                "replay": {
+                  "wall_seconds": 5.694136145999892,
+                  "process_cpu_seconds": 5.696189833000005
+                },
+                "backward_step": {
+                  "wall_seconds": 8.023121511,
+                  "process_cpu_seconds": 8.02705611600004
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.07681446299989148,
+                  "process_cpu_seconds": 0.06231153099997755
+                }
+              },
+              "cpu": 13.871715479999978,
+              "peak_bytes": 14148271616,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4704,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.000299040000073
+            },
+            "serving_peak_bytes": 3262193152,
+            "server_peak_bytes": 3262193152
+          },
+          {
+            "seconds": 18.942843231000097,
+            "cpu": 5.04981085299994,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.019528949999994,
+                "process_cpu_seconds": 5.021009302000039
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.91250721099982,
+                "process_cpu_seconds": 0.018000888000074156
+              },
+              "install": {
+                "wall_seconds": 0.010487185000101817,
+                "process_cpu_seconds": 0.010488223000038488
+              }
+            },
+            "trainer": {
+              "version": 3,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3835,
+              "log_write_bytes": 3835,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.003529227999933937,
+                  "process_cpu_seconds": 0.0005092899999681322
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0881157080000321,
+                  "process_cpu_seconds": 0.08820283100004644
+                },
+                "replay": {
+                  "wall_seconds": 5.57214633500007,
+                  "process_cpu_seconds": 5.574832779000019
+                },
+                "backward_step": {
+                  "wall_seconds": 8.026692320999928,
+                  "process_cpu_seconds": 8.030859615999987
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.08411542699991514,
+                  "process_cpu_seconds": 0.06413225199997896
+                }
+              },
+              "cpu": 13.75860610799998,
+              "peak_bytes": 14409046016,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4768,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.912220158000082
+            },
+            "serving_peak_bytes": 3262709760,
+            "server_peak_bytes": 3262709760
+          },
+          {
+            "seconds": 19.54310631500016,
+            "cpu": 5.032060827999999,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.001826720999816,
+                "process_cpu_seconds": 5.003246365999985
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.530437946999882,
+                "process_cpu_seconds": 0.017951688000039212
+              },
+              "install": {
+                "wall_seconds": 0.01047647199993662,
+                "process_cpu_seconds": 0.010505223999984992
+              }
+            },
+            "trainer": {
+              "version": 4,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3548,
+              "log_write_bytes": 3548,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.003220252000119217,
+                  "process_cpu_seconds": 0.0005657099999893944
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08006332100012514,
+                  "process_cpu_seconds": 0.08013107800002217
+                },
+                "replay": {
+                  "wall_seconds": 5.787572988999955,
+                  "process_cpu_seconds": 5.786897216
+                },
+                "backward_step": {
+                  "wall_seconds": 8.41722184199989,
+                  "process_cpu_seconds": 8.42003289600001
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.09661525299998175,
+                  "process_cpu_seconds": 0.06793848400002389
+                }
+              },
+              "cpu": 14.355638193999994,
+              "peak_bytes": 13676316160,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4448,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.530161182999791
+            },
+            "serving_peak_bytes": 3261275648,
+            "server_peak_bytes": 3261275648
+          },
+          {
+            "seconds": 18.969334272000197,
+            "cpu": 5.034659688000033,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.004331599999887,
+                "process_cpu_seconds": 5.0052402569999686
+              },
+              "trainer_rpc": {
+                "wall_seconds": 13.954091994999999,
+                "process_cpu_seconds": 0.018513598000026832
+              },
+              "install": {
+                "wall_seconds": 0.010524602000032246,
+                "process_cpu_seconds": 0.010525652999945123
+              }
+            },
+            "trainer": {
+              "version": 5,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3353,
+              "log_write_bytes": 3353,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.002195095999923069,
+                  "process_cpu_seconds": 0.000435790000040015
+                },
+                "retokenize": {
+                  "wall_seconds": 0.0838218239998696,
+                  "process_cpu_seconds": 0.08383040999996183
+                },
+                "replay": {
+                  "wall_seconds": 5.595787600999984,
+                  "process_cpu_seconds": 5.598317248000001
+                },
+                "backward_step": {
+                  "wall_seconds": 8.037628678999909,
+                  "process_cpu_seconds": 8.04132555000001
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.09747804600010568,
+                  "process_cpu_seconds": 0.07463522599994121
+                }
+              },
+              "cpu": 13.798614394000026,
+              "peak_bytes": 12637948928,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397202,
+              "rpc_seconds": 13.953794949999974
+            },
+            "serving_peak_bytes": 3259067392,
+            "server_peak_bytes": 3259067392
+          },
+          {
+            "seconds": 19.12372315199991,
+            "cpu": 5.0476137709999875,
+            "phases": {
+              "serve": {
+                "wall_seconds": 5.017652899000041,
+                "process_cpu_seconds": 5.018585061999943
+              },
+              "trainer_rpc": {
+                "wall_seconds": 14.095131815000059,
+                "process_cpu_seconds": 0.018096184999990328
+              },
+              "install": {
+                "wall_seconds": 0.010531271999980163,
+                "process_cpu_seconds": 0.010532373999922129
+              }
+            },
+            "trainer": {
+              "version": 6,
+              "checkpoint_bytes": 13213932,
+              "log_read_bytes": 3347,
+              "log_write_bytes": 3347,
+              "phases": {
+                "persist_read": {
+                  "wall_seconds": 0.0033310040000742447,
+                  "process_cpu_seconds": 0.0004888500000106433
+                },
+                "retokenize": {
+                  "wall_seconds": 0.08282144800000424,
+                  "process_cpu_seconds": 0.08289075999994111
+                },
+                "replay": {
+                  "wall_seconds": 5.726615613000149,
+                  "process_cpu_seconds": 5.729314683999974
+                },
+                "backward_step": {
+                  "wall_seconds": 8.052582217000008,
+                  "process_cpu_seconds": 8.055646526000032
+                },
+                "checkpoint_export": {
+                  "wall_seconds": 0.10292863799986662,
+                  "process_cpu_seconds": 0.06535647300006531
+                }
+              },
+              "cpu": 13.933761783000023,
+              "peak_bytes": 12884191232,
+              "audit": null
+            },
+            "transfer": {
+              "request_bytes": 4256,
+              "response_bytes": 4397202,
+              "rpc_seconds": 14.094852591000063
+            },
+            "serving_peak_bytes": 3259468800,
+            "server_peak_bytes": 3259468800
+          }
+        ]
+      }
+    }
+  ],
+  "complete": true
+}

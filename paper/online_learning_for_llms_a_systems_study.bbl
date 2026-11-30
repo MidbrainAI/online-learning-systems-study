@@ -1,0 +1,90 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bottou(1998)]{bottou1998}
+L{\'e}on Bottou.
+\newblock Online algorithms and stochastic approximations.
+\newblock In David Saad, editor, \emph{On-Line Learning in Neural Networks}.
+  Cambridge University Press, 1998.
+\newblock URL \url{https://leon.bottou.org/papers/bottou-98x}.
+
+\bibitem[Chen et~al.(2024)Chen, Ye, Wu, Zhuo, Ceze, and Krishnamurthy]{punica}
+Lequn Chen, Zihao Ye, Yongji Wu, Danyang Zhuo, Luis Ceze, and Arvind
+  Krishnamurthy.
+\newblock {Punica: Multi-Tenant LoRA Serving}.
+\newblock MLSys, 2024.
+\newblock URL \url{https://arxiv.org/abs/2310.18547}.
+
+\bibitem[Derehag(2026)]{derehag2026d2l}
+Jesper Derehag.
+\newblock {Doc-to-LoRA} analysis: Query conditioning, wrong facts, and
+  distractor interference.
+\newblock \emph{arXiv preprint arXiv:2611.30825}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.30825}.
+
+\bibitem[Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen]{hu}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen.
+\newblock {LoRA: Low-Rank Adaptation of Large Language Models}.
+\newblock ICLR, 2022.
+\newblock URL \url{https://arxiv.org/abs/2106.09685}.
+
+\bibitem[Huang et~al.(2026)Huang, Zhao, Yan, Zhang, Wang, Wang, Wang, and
+  Deng]{collm}
+Shaoyuan Huang, Yunfeng Zhao, Na~Yan, Tiancheng Zhang, Xiaokai Wang, Xiaofei
+  Wang, Wenyu Wang, and Yansha Deng.
+\newblock {CoLLM: Continuous Adaptation for SLO-Aware LLM Serving on Shared GPU
+  Clusters}.
+\newblock arXiv:2604.16400, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.16400}.
+
+\bibitem[Huang et~al.(2025)Huang, Liu, Gunawi, Li, and Hwang]{alchemist}
+Yuyang Huang, Yuhan Liu, Haryadi~S. Gunawi, Beibin Li, and Changho Hwang.
+\newblock {Alchemist: Towards the Design of Efficient Online Continual Learning
+  System}.
+\newblock arXiv:2503.01066, 2025.
+\newblock URL \url{https://arxiv.org/abs/2503.01066}.
+
+\bibitem[Krause et~al.(2018)Krause, Kahembwe, Murray, and Renals]{krause}
+Ben Krause, Emmanuel Kahembwe, Iain Murray, and Steve Renals.
+\newblock {Dynamic Evaluation of Neural Sequence Models}.
+\newblock ICML, 2018.
+\newblock URL \url{https://arxiv.org/abs/1709.07432}.
+
+\bibitem[Oliaro et~al.(2026)Oliaro, Miao, Cheng, Kada, Wu, Gao, Huang,
+  Delacourt, Yang, Wang, Unger, and Jia]{flex}
+Gabriele Oliaro, Xupeng Miao, Xinhao Cheng, Vineeth Kada, Mengdi Wu, Ruohan
+  Gao, Yingyi Huang, Remi Delacourt, April Yang, Yingcheng Wang, Colin Unger,
+  and Zhihao Jia.
+\newblock {FlexLLM: Token-Level Co-Serving of LLM Inference and Finetuning with
+  SLO Guarantees}.
+\newblock NSDI, 2026.
+\newblock URL \url{https://arxiv.org/abs/2402.18789}.
+
+\bibitem[Rajpurkar et~al.(2016)Rajpurkar, Zhang, Lopyrev, and
+  Liang]{rajpurkar2016squad}
+Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, and Percy Liang.
+\newblock {SQuAD}: 100,000+ questions for machine comprehension of text.
+\newblock In \emph{Proceedings of EMNLP}, 2016.
+\newblock \doi{10.18653/v1/D16-1264}.
+
+\bibitem[Wang et~al.(2024)Wang, Ma, and Cai]{temp}
+Y.~Wang, D.~Ma, and D.~Cai.
+\newblock {With Greater Text Comes Greater Necessity: Inference-Time Training
+  Helps Long Text Generation}.
+\newblock COLM, 2024.
+\newblock URL \url{https://arxiv.org/abs/2401.11504}.
+
+\bibitem[Zhu et~al.(2026)Zhu, Su, Ding, Song, Wang, and Pekhimenko]{fusion}
+Zhanda Zhu, Qidong Su, Yaoyao Ding, Kevin Song, Shang Wang, and Gennady
+  Pekhimenko.
+\newblock {LoRAFusion: Efficient LoRA Fine-Tuning for LLMs}.
+\newblock EuroSys, 2026.
+\newblock URL \url{https://arxiv.org/abs/2510.00206}.
+
+\end{thebibliography}
