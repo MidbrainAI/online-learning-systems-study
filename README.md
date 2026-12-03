@@ -1,10 +1,8 @@
 # Online Learning for LLMs: A Systems Study
 
-[![arXiv: submitted (local PDF)](https://img.shields.io/badge/arXiv-submitted-b31b1b.svg)](paper/online_learning_for_llms_a_systems_study.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.41091-b31b1b.svg)](https://arxiv.org/abs/2611.41091)
 
-Jesper Derehag, MidBrain · [jesper@midbrain.ai](mailto:jesper@midbrain.ai)
-
-[Read the paper (PDF)](paper/online_learning_for_llms_a_systems_study.pdf) · [LaTeX source](paper/online_learning_for_llms_a_systems_study.tex) · [MidBrain Research](https://www.midbrain.ai/#research) · [MidBrain Memory](https://memory.midbrain.ai/)
+[Read the paper on arXiv](https://arxiv.org/abs/2611.30825) · [MidBrain Research](https://www.midbrain.ai/#research) · [MidBrain Memory](https://memory.midbrain.ai/)
 
 Companion repository for **Online Learning for LLMs: A Systems Study**. The paper measures what happens when an inference server keeps the activations from a response and reuses them to update a LoRA adapter. In a matched benchmark on NVIDIA A10G GPUs, the online update took about one-third less time from request to usable adapter than replay on a separate trainer, while increasing peak GPU memory on the inference server.
 
